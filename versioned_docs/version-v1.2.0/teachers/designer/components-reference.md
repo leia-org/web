@@ -207,6 +207,7 @@ The **Behaviour** card shows the new values.
 | 3 | **Role** | A short label of the role the character plays, for example `Interviewee (library manager)`. |
 | 4 | **Tooltip** | The first thing students see in the chat under "Try typing". A good opening line lowers the barrier to the first message. |
 | 5 | **Process** | Informative here. The problem decides the final process. |
+| | **Conversation Dynamics** | Two optional switches under **Process**, added after this screenshot was taken. **LEIA Speaks First** makes the character open the conversation with the message you write under "What should LEIA say first?". **Stopping condition** lets the character end the conversation when what you write under "When should LEIA end the conversation?" happens, and until then the student cannot finish by themselves. Both are ignored in a MultiLEIA stage. |
 | 6 | **Save** | Keeps the changes in the draft. |
 
 Behaviours written by the AI assistant are already placeholder based, so they can be reused with other personas.

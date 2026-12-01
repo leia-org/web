@@ -80,7 +80,7 @@ The list is sorted by last update and loads ten more replications each time you 
 
 ## Experiments
 
-Experiments are the activities of the Designer: your own, published or not, and every activity other users have published. The Workbench does not edit them, it copies them into replications.
+Experiments are the activities of the Designer: your own, published or not, and every activity other users have published. The sidebar entry reads **Experiments** and the page it opens is titled **Activities**. The Workbench does not edit them, it copies them into replications.
 
 ![Experiments list](../../img/teachers/workbench/03-experiments.webp)
 

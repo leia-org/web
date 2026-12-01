@@ -102,7 +102,7 @@ A student who finished starts a fresh session.
 
 | # | Control | What it does |
 |---|---|---|
-| 1 | **Language** | The language of the conversation, the evaluation and the feedback. Free text, for example `Spanish` or `es`. The edit button is labelled **Rename**. The LEIA may still switch language if a student clearly writes in another one. |
+| 1 | **Language** | The language of the conversation, the evaluation and the feedback. Free text, for example `Spanish` or `es`. Change it with **Edit**. The LEIA may still switch language if a student clearly writes in another one. |
 | 2 | **Active** | Whether students can join. A new replication starts inactive. Activation checks that every LEIA has a model and a key, and refuses with a list of the LEIAs to fix otherwise. Turning it off stops new joins but does not interrupt sessions in progress. |
 | 3 | **Repeatable** | Whether a student who finished may start again with the same email. When off, a finished student who joins again is stopped at the login form with "User has already finished this replication. Replication is not repeatable." An unfinished session is always resumed, repeatable or not. |
 | 4 | **Duration** | The time limit for each stage of the activity. The countdown starts again in every stage. **No time limit** by default. |
