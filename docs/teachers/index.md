@@ -56,7 +56,9 @@ The same account works in both applications. Students never need an account. The
 |---|---|
 | **Activity** | A group of one or more LEIAs, in one or more stages, prepared in the Designer for a class. The Workbench calls activities **experiments**. You can replicate your own activities at any time. Administrators can also **publish** an activity so that every advanced user can replicate it, and a published activity cannot be changed any more. |
 | **Replication** | One run of an activity in the Workbench. It has its own join code, its own switches (active, repeatable, time limit, language) and its own results. You can create as many replications of an activity as you need, one per class group for instance. Each one is a copy of the activity at the moment you create it. |
-| **Session** | One student working on one replication. A session has a transcript, an optional submitted solution, an evaluation and a score. |
+| **Stage** | One step of an activity. Every activity has at least one, and students go through them in order. Each stage has its own LEIAs, conversation and optional solution. |
+| **Session** | One student working on one stage of a replication. A session has a transcript, an optional submitted solution, an evaluation and a score. |
+| **Rubric** | An optional set of weighted criteria and levels attached to a LEIA, which the automatic evaluation can use to grade instead of the reference solution. |
 | **Label** | A coloured tag you attach to LEIAs to find them later in the library. |
 | **Widget** | An extra panel the student sees next to the chat, such as a code editor that LEIA can read, edit and test. Widgets are part of the problem. |
 | **Supervisor** | A second, private AI that watches the conversation and flags behaviours you asked it to watch for. It can also send a short nudge to the student. |
@@ -100,7 +102,10 @@ flowchart LR
 | Add a code editor the student and LEIA share | [Add the editor](designer/widgets.md#add-the-editor) |
 | Let a second AI watch the conversation | [Enable and configure it](designer/supervisor.md#enable-and-configure-it) |
 | Prepare several LEIAs for the same class | [Give each student one LEIA](designer/activities.md#give-each-student-one-leia) |
+| Grade with criteria and levels | [Evaluation rubrics](designer/rubrics.md) |
 | Prepare a group simulation | [Put every LEIA in one conversation](designer/activities.md#put-every-leia-in-one-conversation) |
+| Chain several steps and reuse what students did before | [Conversation flow](designer/activities.md#conversation-flow) and [Use the output of an earlier stage](designer/activities.md#use-the-output-of-an-earlier-stage) |
+| Ask students for consent to use their data | [Data Usage](workbench/replication-settings.md#data-usage) |
 | Open an activity to students | [Create a replication](workbench/index.md#create-a-replication) and [Open or close the replication](workbench/replication-settings.md#open-or-close-the-replication) |
 | Choose the model, the voice or the automatic evaluation | [Runner](workbench/leia-settings.md#runner), [Voice](workbench/leia-settings.md#voice) and [Ask for a solution and grade it](workbench/leia-settings.md#ask-for-a-solution-and-grade-it) |
 | See the activity through the eyes of a student | [Walk the path yourself](workbench/students.md#walk-the-path-yourself) |

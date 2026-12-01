@@ -51,6 +51,8 @@ There are three ways to start.
 
 If the LEIA has a code editor widget only OpenAI models are offered, because the widget's tools need them.
 
+None of the three is available for a LEIA whose behaviour or rubric uses the output of a previous stage. The buttons are disabled with "Cannot test in Designer because this LEIA references previousStage. Add it to a staged activity and test it in Workbench", and the chip of the preview reads **Workbench only**. Try it with **Test activity** in a replication. See [Use the output of an earlier stage](activities.md#use-the-output-of-an-earlier-stage).
+
 ### Test from the library
 
 1. Move the mouse over the row of the LEIA.

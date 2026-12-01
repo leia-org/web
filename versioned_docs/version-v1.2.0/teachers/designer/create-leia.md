@@ -23,7 +23,7 @@ authors:
 # Create a LEIA with the AI assistant
 
 :::info Who can do this
-The **advanced** and **admin** roles. An instructor can follow every step but **Finish LEIA** will be refused, because the assistant creates a new behaviour and instructors cannot create behaviours. Instructors should use the [quick start](../../tutorials/create-leia/index.md) instead.
+The **advanced** and **admin** roles. For an instructor the assistant can write the persona and the problem and reuse a behaviour of the library, but it cannot write a new behaviour, because instructors cannot create behaviours. Instructors should use the [quick start](../../tutorials/create-leia/index.md) instead.
 :::
 
 :::info Start from a featured LEIA
@@ -32,7 +32,7 @@ If you want a new exercise similar to one that already exists, start from a [fea
 
 This page follows the creation of a complete LEIA from a one-paragraph description, and explains every control of the design screen on the way. The example is a requirements interview with Helen Park, the manager of a small university library. Expect fifteen minutes the first time.
 
-This video shows the same example from start to finish. It goes through the brief, the assistant writing the persona, the behaviour and the problem, a short [test chat](#test-before-saving) and **Finish LEIA** (2.5 minutes, no sound, the waits for the AI are sped up). Its names start with `docs-demo-` because it was made for this documentation.
+This video shows the same example from start to finish. It goes through the brief, the assistant writing the persona, the behaviour and the problem, a short [test chat](#test-before-saving) and **Finish LEIA** (2.5 minutes, no sound, the waits for the AI are sped up). Its names start with `docs-demo-` because it was made for this documentation. It was recorded before the assistant asked you to approve its changes, so it shows green confirmation lines where the [proposal card](#review-what-the-assistant-proposes) appears today.
 
 <video
   controls
@@ -62,7 +62,7 @@ Press **Design** in the sidebar or **New LEIA** in the library.
 |---|---|---|
 | 1 | Step indicator | **1 New LEIA** is where you build. **2 Review** is where you name and finish. |
 | 2 | **Activity setup** | The widgets of the problem. It stays empty until a problem exists. See [Code editor widget](widgets.md). |
-| 3 | **AI Assistant** | The chat where you describe what you want. The assistant writes the persona, the behaviour and the problem for you. |
+| 3 | **AI Assistant** | The chat where you describe what you want. The assistant proposes the persona, the behaviour and the problem, and you approve them. |
 | 4 | **Workbench preview** | A summary of the LEIA being built. Click a card to edit that component. The **Test LEIA** button lives here. |
 | 5 | **Design menu** | The three dots. **Assistant settings** chooses the model and key the assistant uses. Administrators also find **Components** here, a manual picker of existing personas, problems and behaviours. |
 | 6 | **Drafts** | Your saved drafts. The number counts them. |
@@ -93,7 +93,7 @@ Changing either value starts a new assistant conversation on the server. The set
 2. Type your brief in the message box (2). Name the character, the goal of the student, the deliverable and its format.
 3. Press **Send message** (3).
 
-The assistant starts to write the components.
+The assistant searches the library and prepares a proposal.
 
 ![Assistant prompt](../../img/teachers/create-leia/03-assistant-prompt.webp)
 
@@ -107,30 +107,44 @@ The brief used in this example was
 
 > Create a requirements-elicitation activity about a library booking system. The persona is Helen Park, the manager of a small university library. She wants a web application so students can book study rooms and borrow books. Students must interview Helen to discover the requirements and deliver a UML class diagram in Mermaid syntax as their solution.
 
-A good brief names the character, the goal of the student, the deliverable and its format. The assistant does the rest. It can also read the current components, reuse an existing persona from the library and suggest a title.
+A good brief names the character, the goal of the student, the deliverable and its format. The assistant does the rest. It searches the library first and reuses a persona, a behaviour or a problem that already fits, writes what is missing and suggests a title.
 
-## Watch the assistant work
+## Review what the assistant proposes
 
-1. Wait for the green confirmation lines (1), one for each component the assistant writes.
-2. Check that the chip of the preview reads **Ready to test** (2).
-3. If the **Behaviour** card is empty, send "Apply the behaviour again for this problem". The caution below explains why.
-4. Change the title (3) if you do not like the suggestion.
+The assistant never changes your draft by itself. When it has finished, a **Proposed draft changes** card appears in the chat and waits for your decision.
+
+1. Read the rows of the card, one for each component, for example **Create Problem**, **Create Behaviour** and **Reuse Persona**, plus a **LEIA title** row.
+2. Click the name of a field under a row to read its text.
+3. Press **Apply changes**. The line "Applied the proposed changes to the draft" appears and the preview fills in.
+4. Check that the chip of the preview reads **Ready to test** (2).
+5. Change the title (3) if you do not like the suggestion.
 
 **Test LEIA** (5) and **Review LEIA** (6) are now enabled.
+
+| Part of the card | Meaning |
+|---|---|
+| Row title | The action and the component. **Create** writes a new component, **Replace** writes a new one in place of the current one, **Edit** changes some fields of the current one and **Reuse** takes one from the library as it is. The component is **Problem**, **Behaviour**, **Persona** or **Rubric**. |
+| Names | The name of the component. A crossed-out name followed by an arrow is the component being replaced. A version such as `(v1.0.0)` marks a component reused from the library. |
+| Fields | Each new or changed field opens when you click it. A new component shows **Proposed**, an edited one shows **Before** and **After**. Instructions added at the end of a behaviour are listed with a plus sign. |
+| **Discard** | Drops the proposal. The draft stays as it was. |
+| **Ask for changes** | Moves the cursor to the message box, which now reads "What should change in the proposal?". Type what to change and send it to get a new card. |
+| **Apply changes** | Writes the proposal into the draft. |
+
+If you edit the draft by hand while a card is waiting, the card is replaced by "The draft changed. Send a new message to request an updated proposal".
 
 ![Assistant finished](../../img/teachers/create-leia/04-step1-ready.webp)
 
 | # | Item | Meaning |
 |---|---|---|
-| 1 | Confirmation lines | A green line appears for each component the assistant wrote, with the name it chose. **✓ Problem applied**, **✓ Behaviour applied**, **✓ Persona applied** and **✓ LEIA title suggested**. |
+| 1 | Assistant chat | The conversation, where the **Proposed draft changes** card appears. This screenshot predates the card and shows the confirmation lines it replaced. |
 | 2 | **Ready to test** | The chip in the preview turns from **Draft** to **Ready to test** when the three components combine without errors. |
-| 3 | Title | The title suggested by the assistant. Edit it freely. Once you type your own title the assistant stops suggesting. |
+| 3 | Title | The title suggested by the assistant. Edit it freely. Once you type your own title the assistant only changes it when you ask. |
 | 4 | **Add widget** | Appears in **Activity setup** as soon as a problem exists. |
 | 5 | **Test LEIA** | Starts a test conversation. The draft is saved first. |
 | 6 | **Review LEIA** | Goes to step 2. |
 
-:::caution A new problem clears the behaviour
-Each time the assistant applies a new problem, the current behaviour is removed, because a behaviour must match its problem. If the assistant writes the behaviour before the problem, the preview shows the behaviour card empty and the buttons stay disabled. Simply ask "Apply the behaviour again for this problem" and the assistant rewrites it.
+:::info The problem and the behaviour share a process
+A behaviour must have the same **Process** as its problem. When the assistant proposes a problem with another process, the card also proposes a behaviour and says "The proposed Problem uses a different process. It needs a compatible Behaviour". If **Apply changes** answers "The Problem and Behaviour use different processes. Ask for a proposal with a compatible Behaviour", send exactly that request. Your current behaviour is never removed.
 :::
 
 ### The preview panel
@@ -139,22 +153,24 @@ Each time the assistant applies a new problem, the current behaviour is removed,
 
 | # | Item | What it does |
 |---|---|---|
-| 1 | Status chip | **Draft** or **Ready to test**. |
+| 1 | Status chip | **Draft** or **Ready to test**. It reads **Workbench only** when the LEIA uses the output of a previous stage, which the Designer cannot test. See [Use the output of an earlier stage](activities.md#use-the-output-of-an-earlier-stage). |
 | 2 | Title | The name proposed for the LEIA. You confirm or change it in step 2. |
 | 3 | **Persona** card | Full name, personality and description. Click to open the persona editor. |
 | 4 | **Behaviour** card | Role, process and description. Click to open the behaviour editor. |
 | 5 | **Problem** card | Solution format, number of widgets, description and details. Click to open the problem editor. |
-| 6 | **Test LEIA** | Opens the test chat with the current components. |
+| 6 | **Test LEIA** | Opens the test chat with the current components. Disabled when the chip reads **Workbench only**. |
+
+Under the cards, **Add evaluation rubric (optional)** adds a rubric to the LEIA. See [Evaluation rubrics](rubrics.md).
 
 Every field of the three editors is explained in [Persona, Problem and Behaviour fields](components-reference.md). If a component cannot be combined with the others, a red message under the title explains why, for example a constraint of the problem that the behaviour does not satisfy.
 
 ## Refine with the assistant or by hand
 
-You can keep talking to the assistant. "Make Helen more reluctant to give details", "add a non-functional requirement about accessibility", "change the solution format to plain text". Each request rewrites the component concerned and the preview updates.
+You can keep talking to the assistant. "Make Helen more reluctant to give details", "add a non-functional requirement about accessibility", "change the solution format to plain text". Each request produces a new **Proposed draft changes** card for the component concerned, and the preview updates when you press **Apply changes**.
 
-You can also click a card and edit the fields yourself. Edited components are marked as new, so a new persona, problem or behaviour is created when you finish, even if the assistant reused an existing one.
+You can also click a card and edit the fields yourself. Edited components are marked as new, so a new persona, problem or behaviour is created when you finish, even if the assistant reused an existing one. When the assistant edits a component that came from the library, it works on a copy named after the original with `-copy` at the end, and the original stays as it was.
 
-This video loads a LEIA with **Design from this**, asks the assistant to make the character more reluctant to give details, edits the persona by hand and then leaves with **Discard and leave**, so nothing is saved (under a minute, no sound, the wait for the AI is sped up). The LEIA is `docs-demo-library-booking-system`, made for this documentation.
+This video loads a LEIA with **Design from this**, asks the assistant to make the character more reluctant to give details, edits the persona by hand and then leaves with **Discard and leave**, so nothing is saved (under a minute, no sound, the wait for the AI is sped up). The LEIA is `docs-demo-library-booking-system`, made for this documentation. Like the video above, it predates the proposal card.
 
 <video
   controls
@@ -172,7 +188,8 @@ This video loads a LEIA with **Design from this**, asks the assistant to make th
 
 1. Type the request in the message box, for example "Make Helen more reluctant to give details".
 2. Press **Send message**.
-3. Wait for the green confirmation line and check the card of that component in the preview.
+3. Read the **Proposed draft changes** card. An **Edit** row lists the changed fields with **Before** and **After**.
+4. Press **Apply changes** and check the card of that component in the preview.
 
 ### Edit a component by hand
 

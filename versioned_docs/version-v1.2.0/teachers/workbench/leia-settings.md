@@ -29,7 +29,7 @@ authors:
 The owner of the replication, administrators and anyone with its share link.
 :::
 
-The **LEIAs** section of a replication lists every LEIA of the activity. Each one has its own page with the switches that decide what the student does at the end, which model plays the character and whether the student talks or types. Changes to the two **Conversation** switches and to the infographic options are saved at once. Changes in the **Runner** block need the **Save** button.
+The **LEIAs** section of a replication lists every LEIA of the activity under the stage it belongs to, **Stage 1 · name**, **Stage 2 · name** and so on. Each one has its own page with the switches that decide what the student does at the end, which model plays the character and whether the student talks or types. Changes in the **Conversation** block, in the **Previous stage buttons** and in the infographic options are saved at once. Changes in the **Runner** block need the **Save** button.
 
 ## The LEIA page
 
@@ -37,9 +37,10 @@ The **LEIAs** section of a replication lists every LEIA of the activity. Each on
 
 1. Choose **LEIAs** in the sub-menu of the replication and open the LEIA.
 2. Turn on **Ask for student solution** (4).
-3. Turn on **Automatic evaluation** (5) if the language model should grade it.
+3. Set **Automatic evaluation** (5) to **Classic** or **Rubric** if the language model should grade it.
+4. Leave **Show solution & evaluation** on if students should read the result.
 
-Both switches are saved at once.
+The three settings are saved at once.
 
 ### Offer the infographic
 
@@ -48,35 +49,49 @@ Both switches are saved at once.
 
 Students get a **Guidance** button in the chat.
 
-### Try the LEIA as a student
+### Try the activity as a student
 
-1. Press **Test session** (2). If the runner block has unsaved changes you are asked to save first.
-2. Work in the new tab as a student would.
+1. Press **Test activity**, at the top of the page next to **Stage 1 of 1**. If the runner block has unsaved changes you are asked to save first.
+2. Work in the new tab as a student would, from the first stage to the last.
 
-The session never appears in the results.
+The run never appears in the results.
 
 ![LEIA card in a replication](../../img/teachers/leia-settings/01-leia-card.webp)
 
 | # | Control | What it does |
 |---|---|---|
 | 1 | **View content** | Opens a drawer with the persona, the behaviour and the problem of the LEIA, and a **Raw JSON** tab. |
-| 2 | **Test session** | Starts a session for you with this LEIA, in a new tab. Test sessions never appear in the results, unlike sessions started with the **Demo / test link** of the replication. If the runner block has unsaved changes you are asked to save first. |
+| 2 | **Test activity** | Starts the whole activity for you in a new tab, from its first stage. Test runs never appear in the results, unlike sessions started with the **Demo / test link** of the replication. If the runner block has unsaved changes you are asked to save first. The button now sits at the top of the page, next to **Stage 1 of 1**; the screenshot shows the earlier **Test session** button of each LEIA. |
 | 3 | **Mode** and **Sessions** | The mode of the LEIA in the activity (**standard** or **transcription**) and how many sessions it has run. |
-| 4 | **Ask for student solution** | When on, the student's main button becomes **Go to Editor** (or **Send Solution** with a code widget) and the session ends with a submission. When off, the student simply presses **Finish Session**. |
-| 5 | **Automatic evaluation** | When on, the submission is graded by the language model against the problem's solution and the student sees the evaluation at once. Requires the previous switch. |
+| 4 | **Ask for student solution** | When on, the student's main button becomes **Continue to solution** and the stage ends with a submission. When off, the student simply presses **Finish Stage 1**. The switch is locked on when a later stage uses the solution of this one, or when the rubric of the LEIA needs the solution. |
+| 5 | **Automatic evaluation** | **Off**, **Classic** or **Rubric**. **Classic** grades the submission against the problem's solution. **Rubric** grades with the [rubric](../designer/rubrics.md) of the LEIA, and grades the conversation alone when no solution is asked for. An option is disabled when the LEIA has no reference solution or no rubric. |
+| | **Show solution & evaluation** | Whether the student sees the evaluation and the reference solution after submitting. It reads **Show evaluation** with a rubric and no solution. |
 | 6 | **Show during exercise** | Lets the student open the student infographic from a **Guidance** button in the chat. Disabled when the LEIA has no infographic. |
 | 7 | **Instructor solution** | **View solution** opens the infographic with the solution, for you only. |
 
 The infographics are generated in the Designer, from the **View** dialog of the library. When they are missing the page says "No infographic is available for this LEIA. Open it in Designer and generate the infographic assets before configuring them here."
 
-In a MultiLEIA activity a banner **MultiLEIA activity** summarises the flow and offers **Test MultiLEIA**, which starts a session with every LEIA at once.
+In a MultiLEIA stage a banner **MultiLEIA activity** summarises the flow: the preferred first speaker, the shared problem and the number of messages per round. The solution, the evaluation and the previous stage buttons are managed on the LEIA with the shared problem, and the pages of the other LEIAs say so. **Test activity** starts the conversation with every LEIA of the stage at once.
 
-### Test a MultiLEIA activity
+### Previous stage buttons
 
-1. Choose **LEIAs** in the sub-menu of the replication.
-2. Press **Test MultiLEIA** on the **MultiLEIA activity** banner.
+From the second stage on, the page of a LEIA has a block **Stage 2 · Previous stage buttons**. It decides whether the students of that stage can look back at an earlier one. See [Looking back at the previous stage](students.md#looking-back-at-the-previous-stage) for what they get.
 
-A session starts with every LEIA at once.
+1. Choose the **Source stage**.
+2. Set the **Conversation button** to **Off**, **Chat**, **Editor** or **Chat & Editor**.
+3. Set the **Submitted solution button** in the same way.
+
+Each change is saved at once.
+
+| Control | What it does |
+|---|---|
+| **Source stage** | The earlier stage both buttons read from. A stage that asks for no solution is marked "(no student solution)". |
+| **Conversation button** | Where students get a **Conversation** button that shows their conversation of the source stage: nowhere, in the chat, in the solution editor or in both. |
+| **Submitted solution button** | The same choice for the **Submitted solution** button, which shows what they sent in the source stage. It needs **Ask for student solution** on in the source stage. |
+
+**Editor** only has an effect when **Ask for student solution** is on for this LEIA, because the editor is not shown otherwise.
+
+When a stage has several LEIAs under **Single LEIA assignment**, the buttons are set for each LEIA, so you can give them to some students and not to others. A table **Stage 2 variability** compares the LEIAs of the stage, and **Apply current to all in Stage 2** copies the settings of the open LEIA to the rest.
 
 ## Runner
 
@@ -104,7 +119,7 @@ An **API key** selector appears under **Model** when more than one of your keys 
 
 When the activity has widgets the block warns "This activity uses widgets, so its tool functions require a tool-capable provider. Currently, only OpenAI models are available." and the model list shrinks accordingly.
 
-If you leave the page with unsaved runner changes, or press **Test session** or the **Active** switch, a dialog **Unsaved Changes** asks whether to save first. If a saved model disappears from the catalogue, a dialog **Model not available** lists the LEIAs to fix.
+If you leave the page with unsaved runner changes, or press **Test activity** or the **Active** switch, a dialog **Unsaved Changes** asks whether to save first. If a saved model disappears from the catalogue, a dialog **Model not available** lists the LEIAs to fix.
 
 ### Replace a model that is no longer available
 
@@ -122,12 +137,12 @@ The numbers refer to the screenshot of the [Runner](#runner) block.
 4. With **Legacy (OpenAI Realtime)**, choose the **Realtime voice**. **Show all voices** lifts the filter.
 5. To hide the text of the conversation from the student, turn on **Hide audio transcription** (3).
 6. Press **Save** (6).
-7. Press **Test session** and allow the microphone to hear the result.
+7. Press **Test activity** and allow the microphone to hear the result.
 
 | Mode | Engine | Voices | Notes |
 |---|---|---|---|
 | **Legacy (OpenAI Realtime)** | OpenAI Realtime over WebRTC | Alloy, Coral, Marin, Sage, Shimmer, Ash, Ballad, Cedar, Echo, Verse. The list follows the persona's pronouns, **Show all voices** lifts the filter. | The student gets a floating card with a mute button and a visualiser. Widgets are not available. |
-| **Luke** | OpenAI or Gemini, chosen with **Luke provider** | OpenAI voices alloy, ash, ballad, coral, echo, sage, shimmer, verse. Gemini voices Puck, Charon, Kore, Fenrir, Aoede. | A full-screen stage with the avatar, a mute button and a transcript panel. Widgets stay available. |
+| **Luke** | OpenAI or Gemini, chosen with **Luke provider** | OpenAI voices alloy, ash, ballad, coral, echo, sage, shimmer, verse. Gemini voices Puck, Charon, Kore, Fenrir, Aoede. | A full-screen view with the avatar, a mute button and a transcript panel. Widgets stay available. |
 
 Voice conversations use the platform's own provider keys, not yours. The persona answers in the language of the replication. Voice is not available in MultiLEIA activities.
 

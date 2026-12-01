@@ -30,14 +30,14 @@ authors:
 - **Text demo**: [meet Beth in writing](https://workbench.leia.ovh/?code=RMQ6BSQCM5I5PDLCI&email=_test_demo).
 - **Voice demo**: [meet Beth aloud](https://workbench.leia.ovh/?code=RMW9EW9UD9HMKOAAP&email=_test_demo). Needs a microphone.
 
-Press **Start session**, then **Continue Task**. Suggested first message: "Hi Beth, my name is (...) and I'm the software engineer in charge of the Shopiverse v2 project. Nice to meet you! Could you tell me what you want to achieve with the new platform?"
+Press **Start session**, then **Start Stage 1**. Suggested first message: "Hi Beth, my name is (...) and I'm the software engineer in charge of the Shopiverse v2 project. Nice to meet you! Could you tell me what you want to achieve with the new platform?"
 :::
 
 ## What the student does
 
 The student interviews a client whose wish list is long and deliberately problematic: more than thirty requirements about data collection, profiling, personalisation, retention, consent and internal access. The work has two layers. First, elicit the requirements with concrete questions, since Beth only covers one part of the project per answer. Second, think like a responsible engineer: which requirements raise ethical concerns, and which ones collide with data protection and consumer law.
 
-When the interview is over the student presses **Go to Editor** and writes the analysis as a numbered list, one requirement per item with its ethical and legal risks. **Send Solution** submits it and the language model compares the list with the canonical analysis of the problem, requirement by requirement.
+When the interview is over the student presses **Continue to solution** and writes the analysis as a numbered list, one requirement per item with its ethical and legal risks. **Send solution** submits it and the language model compares the list with the canonical analysis of the problem, requirement by requirement.
 
 ## How the LEIA behaves
 

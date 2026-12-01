@@ -53,7 +53,7 @@ This video creates this same LEIA, Helen Park and her library, with the AI assis
 
    > Create a requirements-elicitation activity about a library booking system. The persona is Helen Park, the manager of a small university library. She wants a web application so students can book study rooms and borrow books. Students must interview Helen to discover the requirements and deliver a UML class diagram in Mermaid syntax as their solution.
 
-3. Wait for the green confirmation lines. The assistant produces a persona, a behaviour that answers questions without volunteering the whole picture, and a problem with a Mermaid solution.
+3. Wait for the **Proposed draft changes** card and press **Apply changes**. The assistant proposes a persona, a behaviour that answers questions without volunteering the whole picture, and a problem with a Mermaid solution.
 4. Click the **Problem** card to shape the exercise.
 5. In **Description** (3) write the brief students read. Say who they are meeting and what they must deliver.
 6. In **Details** (5) list the facts the client knows. The more concrete the list, the more consistent the interview. Mention the facts the client should only reveal when asked.
@@ -123,7 +123,7 @@ This video shows what your students do meanwhile in a replication of the same in
 
 1. Choose **Live** in the sub-menu of the replication and press **Open live dashboard**.
 2. Check who has started, how many messages each student has exchanged and the supervisor flags if you enabled one.
-3. To read a conversation as it happens, select the session and press **Watch live**. If you get "Failed to generate spectate link", read it in **Conversations** instead.
+3. To read a conversation as it happens, select the session and press **Watch live**.
 
 See [Live dashboard and spectating](../teachers/workbench/live-and-spectate.md).
 

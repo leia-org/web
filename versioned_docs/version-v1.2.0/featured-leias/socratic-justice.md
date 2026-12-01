@@ -29,14 +29,14 @@ authors:
 - **Text demo**: [argue with Sócrates in writing](https://workbench.leia.ovh/?code=RMW212TJ9RDSNGDEF&email=_test_demo).
 - **Voice demo**: [argue with Sócrates aloud](https://workbench.leia.ovh/?code=RMW2144IANUO7XRHX&email=_test_demo). Needs a microphone.
 
-Press **Start session**, then **Continue Task**. Sócrates waits for you to open the conversation. Suggested first message: "Hi Sócrates, I'd like to talk about justice. For me, justice means giving each person what they deserve. Would you agree?"
+Press **Start session**, then **Start Stage 1**. Sócrates waits for you to open the conversation. Suggested first message: "Hi Sócrates, I'd like to talk about justice. For me, justice means giving each person what they deserve. Would you agree?"
 :::
 
 ## What the student does
 
 The student states their own idea of justice, defends it and compares it with the classical alternatives the problem lists: justice as obeying the law, as giving each their due, as balance or harmony, as the advantage of the stronger, as a personal and social virtue. Personal or social examples are welcome as long as the discussion stays philosophical.
 
-At the end the student presses **Go to Editor**, writes the position they have reached in plain text and presses **Send Solution**. The language model then evaluates whether the exchange was a genuine Socratic dialogue: different perspectives compared, concepts clarified, arguments contrasted, rather than a one-sided presentation or a superficial chat.
+At the end the student presses **Continue to solution**, writes the position they have reached in plain text and presses **Send solution**. The language model then evaluates whether the exchange was a genuine Socratic dialogue: different perspectives compared, concepts clarified, arguments contrasted, rather than a one-sided presentation or a superficial chat.
 
 ## How the LEIA behaves
 

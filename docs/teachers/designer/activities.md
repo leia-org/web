@@ -78,9 +78,9 @@ The activity disappears from the list.
 | 1 | **New Activity** | Asks for a name and creates an empty activity with one stage. Names are unique across all users. |
 | 2 | Search | Filters the activities by name. The page loads more activities as you scroll down. |
 | 3 | **Ownership** | **All available activities** shows yours and every published activity of other users. **My activities** shows only yours. |
-| 4 | LEIA count | How many LEIAs the activity holds. A **Published** chip appears next to it once the activity is published. |
+| 4 | LEIA count | How many LEIAs the activity holds. A **Published** chip appears next to it once the activity is published, and a **MultiLEIA** chip when one of its stages is a MultiLEIA conversation. |
 | 5 | **Delete** | Deletes the activity immediately, without confirmation. Only on your own unpublished activities. |
-| 6 | **Replicate** | Opens the activity in the Workbench to create a replication, published or not. See [Replicate an activity](#replicate-an-activity). |
+| 6 | **Replicate** | Opens the activity in the Workbench to create a replication, published or not. It is disabled, with the reason in its tooltip, while the activity is not ready. See [Replicate an activity](#replicate-an-activity). |
 | 7 | Arrow | Expands or collapses the activity to show its stages and its LEIAs. |
 | 8 | **Stage** | The stage the LEIA belongs to. |
 | 9 | Eye | Opens the read-only view of the LEIA. |
@@ -122,7 +122,9 @@ Expand the activity to see its LEIAs. Each one has its **Stage** chip, the eye i
 | **standard** | The student talks to the LEIA. |
 | **transcription** | The student reads a prepared conversation and cannot write. Good for analysis tasks such as "find the requirements in this interview". |
 
-**transcription** is disabled, with a tooltip that says why, in a MultiLEIA stage, for a LEIA that uses the output of an earlier stage, and in a stage whose conversation a later stage uses.
+**transcription** is disabled, with a tooltip that says why, in a MultiLEIA stage and for a LEIA that uses the output of an earlier stage.
+
+A LEIA in transcription mode can sit in a stage whose conversation a later stage uses, as long as its transcript is stored as chat messages. Until it is, the LEIA shows "Add transcription chat messages because Stage 2 uses this stage's conversation". An external link is not enough there, because the later stage needs the text.
 
 ### Transcription mode
 
@@ -172,9 +174,9 @@ The chip reads **Chat Messages**.
 
 Every update replaces the previous transcript, the page warns "Any transcription update overwrites previous data".
 
-**Auto Generate** opens a **Transcription Preview** dialog while the platform writes the conversation. It shows the messages with the character on the left and the student on the right, and two buttons, **Save Transcription** and **Cancel**. On the development version the generator wrote in Spanish even for an English behaviour, so read the result before saving.
+**Auto Generate** opens a **Transcription Preview** dialog while the platform writes the conversation. It shows the messages with the character on the left and the student on the right, and two buttons, **Save Transcription** and **Cancel**. The generator writes in Spanish even for an English behaviour, so read the result before saving.
 
-When you arrive in the chat from **Generate**, the header gains a **Save Transcription** button. Have the conversation you want students to read, then press it. On the development version this path currently fails with "Failed to create transcription session", so prefer **Auto Generate** or **JSON Edit** there.
+**Generate** opens the test chat with your default API key and its model. When you arrive in the chat, the header gains a **Save Transcription** button. Have the conversation you want students to read, then press it. Without an active key the page says "Configure an API key before generating a transcription", and "No compatible API key and model available to start this transcription chat" when none of your keys fits the LEIA. See [API keys and models](../api-keys.md).
 
 ![Saved transcript viewer](../../img/teachers/activities/04-transcription-view.webp)
 
@@ -182,7 +184,7 @@ Once a transcript is stored, the chip turns into **Chat Messages** and the eye i
 
 ## Conversation flow
 
-An activity is a list of stages, shown under **Activity stages** when you expand it. Students go through the stages in order and move on with **Continue to next stage** in the Workbench. A new activity has one stage, which is all most classes need. Each stage has its own **Conversation mode**.
+An activity is a list of stages, shown under **Activity stages** when you expand it. Students go through the stages in order and move on with **Continue to Stage 2** in the Workbench. See [Activities with several stages](../workbench/students.md#activities-with-several-stages) for what they see. A new activity has one stage, which is all most classes need. Each stage has its own **Conversation mode**.
 
 ### Add, move or remove stages
 
@@ -235,12 +237,22 @@ With **Single LEIA assignment** and several LEIAs in a stage, each student is gi
 
 ### Use the output of an earlier stage
 
-A behaviour can quote what happened in an earlier stage with `{{previousStage.outputs.conversation}}`, the conversation, or `{{previousStage.outputs.submitedSolution}}`, the solution the student submitted. When a LEIA of stage 2 or later uses one of them, its stage shows **Source of conversation output** or **Source of submitted solution output**.
+A behaviour, or the evaluation prompt of a [rubric](rubrics.md), can quote what happened in an earlier stage.
+
+| Placeholder | What it brings | Selector shown in the stage |
+|---|---|---|
+| `{{previousStage.outputs.conversation}}` | The conversation of the earlier stage. | **Source of conversation output** |
+| `{{previousStage.outputs.submitedSolution}}` | The solution the student submitted there. | **Source of submitted solution output** |
+| `{{previousStage.leia.problem.description}}` and the other fields of that problem | The problem the student worked on there: `description`, `details`, `personaBackground`, `solution`, `initialSolution`, `solutionFormat`, `evaluationPrompt` and `process`. | **Source of previous stage problem** |
+
+When a LEIA of stage 2 or later uses one of them, its stage shows the matching selector.
 
 1. Choose the earlier stage the output comes from.
 2. Press **Save stages** (10).
 
-A LEIA in the first stage cannot use them: the editor says "Move this stage after its source stage." Saving without a source is allowed, publishing is not, which is what "Choose an earlier stage before publishing the activity." means. A stage whose conversation a later stage uses cannot hold LEIAs in transcription mode.
+A LEIA in the first stage cannot use them: the editor says "Move this stage after its source stage." Saving without a source is allowed, but the activity can then be neither published nor replicated, which is what "Choose an earlier stage before publishing or replicating the activity." means. When the source stage is a transcription without chat messages, the selector says "Add transcription chat messages to Stage 1 before publishing or replicating."
+
+A LEIA that uses these placeholders cannot be tested in the Designer, because there is no earlier stage there. **Test LEIA** is disabled with "Cannot test in Designer because this LEIA references previousStage. Add it to a staged activity and test it in Workbench." Try it with **Test activity** in a replication instead. See [LEIA settings in a replication](../workbench/leia-settings.md#try-the-activity-as-a-student).
 
 ## Publish and replicate
 
@@ -276,6 +288,18 @@ Advanced users do not publish. They replicate their own activities directly, and
 
 See [Create a replication](../workbench/index.md#create-a-replication) for the rest.
 
-The replication is a copy of the activity at that moment: later changes to the activity do not reach it. Replication names are unique across all users and the field starts with the name of the activity. If a replication with that name already exists, as it does after a **Quick replication**, **Create** does nothing visible, so type another name. An unpublished activity is not checked the way publishing checks it, so a missing LEIA or source shows up in the Workbench when the replication starts.
+The replication is a copy of the activity at that moment: later changes to the activity do not reach it. Replication names are unique across all users and the field starts with the name of the activity. If a replication with that name already exists, as it does after a **Quick replication**, **Create** does nothing visible, so type another name.
+
+**Replicate** is disabled while the activity is not ready, and its tooltip gives the reason. The Workbench runs the same check before it creates the replication.
+
+| Reason shown | What to do |
+|---|---|
+| "Add at least one LEIA before replicating", "Stage 2 requires at least one LEIA" | Add a LEIA to the activity or to that stage, or remove the empty stage. |
+| "Stage 2 requires at least two LEIAs for MultiLEIA" | Add a second LEIA to the stage or set it back to **Single LEIA assignment**. |
+| "MultiLEIA currently supports standard text mode only" | Set every LEIA of the MultiLEIA stage to **standard**. |
+| "The first stage cannot use previous stage references" | Move the LEIA that uses `{{previousStage…}}` to a later stage. |
+| "Select an earlier stage for conversation in stage 2", and the same for submitted solution and problem | Choose the source in the stage and press **Save stages**. See [Use the output of an earlier stage](#use-the-output-of-an-earlier-stage). |
+| "Stage 1 requires non-empty transcription chat messages because stage 2 uses its conversation" | Store the transcript of that LEIA as chat messages. |
+| "Stage 2 cannot use transcription mode because it uses outputs from an earlier stage" | Set that LEIA to **standard**. |
 
 A LEIA cannot be deleted from the library while it belongs to any activity, published or not. The library says "Cannot delete LEIA: it is being used in N activity/activities." Remove it from those activities first.

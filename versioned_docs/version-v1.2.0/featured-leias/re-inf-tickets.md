@@ -28,14 +28,14 @@ authors:
 - **Text demo**: [interview Sara in writing](https://workbench.leia.ovh/?code=RMW1ZMJVYSGWUUZCD&email=_test_demo).
 - **Voice demo**: [interview Sara aloud](https://workbench.leia.ovh/?code=RMW203MK1WB9WW18L&email=_test_demo). Needs a microphone. In this demo the transcript is hidden, so you only hear Sara, like a real meeting.
 
-Press **Start session**, then **Continue Task**. Suggested first message: "Hi Sara, my name is (...) and I'm the software engineer in charge of the online ticket platform. Nice to meet you! Could you tell me how your theaters sell tickets today?"
+Press **Start session**, then **Start Stage 1**. Suggested first message: "Hi Sara, my name is (...) and I'm the software engineer in charge of the online ticket platform. Nice to meet you! Could you tell me how your theaters sell tickets today?"
 :::
 
 ## What the student does
 
 The student leads a client interview. Sara knows her business but nothing about software, so the questions have to be concrete and in her language: shows, theaters, seats, customers, payments. Broad questions get broad answers; the information comes out piece by piece.
 
-When the student has enough, they press **Go to Editor** and write the conceptual model of the platform as a Mermaid class diagram, with a live preview next to the text. **Send Solution** submits it; the language model compares it with the reference model of the problem and the student sees the evaluation at once.
+When the student has enough, they press **Continue to solution** and write the conceptual model of the platform as a Mermaid class diagram, with a live preview next to the text. **Send solution** submits it; the language model compares it with the reference model of the problem and the student sees the evaluation at once.
 
 ## How the LEIA behaves
 

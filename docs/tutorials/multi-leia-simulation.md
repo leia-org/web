@@ -73,7 +73,7 @@ The activity is ready to replicate. Administrators may also press **Publish** so
 2. Press **Create Replication**, type the **Replication Name** and press **Create**.
 3. Choose **LEIAs** in the sub-menu of the replication. A **MultiLEIA activity** banner summarises the flow.
 4. Open each LEIA, set its **Model** and **API key**, leave **Audio mode** on **None** and press **Save**. Without a model and a key on every LEIA the replication cannot be activated, and voice is not available in MultiLEIA.
-5. Press **Test MultiLEIA** on the banner and try the meeting.
+5. Press **Test activity** at the top of the page and try the meeting.
 6. Choose **General** in the sub-menu and turn on **Active**.
 7. Copy the **Student link** and give it to your students.
 
@@ -91,6 +91,6 @@ At the end the student submits the solution of the shared problem and the evalua
 
 - Keep the number of characters small. Three is already a lot for a student to manage.
 - Give the characters visible disagreements. The orchestrator uses roles to decide who speaks, and conflicting roles make for a richer meeting.
-- The supervisor is configured per LEIA, not per activity. If you rely on its flags, run a **Test MultiLEIA** session first and check that they appear in the Live dashboard.
+- The supervisor is configured per LEIA, not per activity. If you rely on its flags, try the meeting through the **Demo / test link** first and check that they appear in the Live dashboard.
 - A replication is a copy of the activity at the moment you create it. Later changes to the stages or the LEIAs of the activity do not reach it, so create a new replication after changing them. A published activity cannot change at all; prepare a second one to try another combination.
 - In a MultiLEIA stage, **LEIA Speaks First**, the stopping condition and the widgets of the problem are ignored.

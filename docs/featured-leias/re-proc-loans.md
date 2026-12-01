@@ -29,14 +29,14 @@ authors:
 - **Text demo**: [interview Maxine in writing](https://workbench.leia.ovh/?code=RMW20P7WLCK9S4R2J&email=_test_demo).
 - **Voice demo**: [interview Maxine aloud](https://workbench.leia.ovh/?code=RMW20QAA4M9IXI433&email=_test_demo). Needs a microphone.
 
-Press **Start session**, then **Continue Task**. Suggested first message: "Hi Maxine, my name is (...) and I'm the software engineer in charge of modelling your loan application process. Nice to meet you! Could you tell me what happens when a loan application arrives?"
+Press **Start session**, then **Start Stage 1**. Suggested first message: "Hi Maxine, my name is (...) and I'm the software engineer in charge of modelling your loan application process. Nice to meet you! Could you tell me what happens when a loan application arrives?"
 :::
 
 ## What the student does
 
 The student runs a process discovery interview. The loan application goes through several checks carried out by different roles, some of them in parallel, before a decision is taken and the outcome is sent to the applicant. Maxine never tells the whole story at once: each answer covers one part of the process, and the student has to ask about who does what, what comes before and after, and what happens when a check fails.
 
-When the picture is complete, the student presses **Go to Editor** and writes the process as a BPMN 2.0 XML model (`<process>` with its events, tasks, gateways and sequence flows). The editor checks that the XML is well formed; there is no diagram preview. **Send Solution** submits it and the language model compares it with the reference process, including the order of the steps, the parallel branches and the decision.
+When the picture is complete, the student presses **Continue to solution** and writes the process as a BPMN 2.0 XML model (`<process>` with its events, tasks, gateways and sequence flows). The editor checks that the XML is well formed; there is no diagram preview. **Send solution** submits it and the language model compares it with the reference process, including the order of the steps, the parallel branches and the decision.
 
 ## How the LEIA behaves
 
