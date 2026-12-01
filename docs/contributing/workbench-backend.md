@@ -192,7 +192,7 @@ The `docker-compose.yml` of the repository builds the image from the local sourc
 All routes are prefixed with `/api/v1`. The **Auth** column uses these terms:
 
 - **Advanced**: `Authorization: Bearer <jwt>` with a token issued by leia-auth for an `advanced` or `admin` account.
-- **Replication access**: the JWT of the owner of the replication or of an admin, or the share token of a shared replication in the `token` query parameter.
+- **Replication access**: the JWT of the owner of the replication or of an admin, or the share token of a shared replication in the `token` query parameter. A share link is not a read-only view: it lets its holder manage that one replication without an account.
 - A dash: no credentials. Participant routes are addressed by the session id, which the participant receives when the session starts.
 
 ### Replications
@@ -274,7 +274,7 @@ The Workbench Backend uses Socket.IO for real-time communication. Connect to `ht
 // Instructor: the user JWT issued by leia-auth
 { token: "user-jwt" }
 
-// Share link of a replication (dashboard, read-only)
+// Share link of a replication (can join its dashboard room)
 { shareToken: "share-token-of-the-replication" }
 
 // Spectator of one session
