@@ -73,7 +73,9 @@ The dashboard receives new messages, session ends and supervisor flags live, thr
 
 ## The spectator view
 
-The spectator page opens in a new tab. Its header reads **Spectator Mode** and shows whether the session is **Active** or **Finished**, the mode of the LEIA, the stage, such as **Stage 1/2**, the elapsed time, the number of messages and a **Copy Link** button that copies the address of the view. Below it, the transcript updates as messages arrive, and the footer reminds the viewer that the page is read only.
+The spectator page opens in a new tab. Its header (1) reads **Spectator Mode** and shows whether the session is **Active** or **Finished**, the mode of the LEIA, the stage, such as **Stage 1/2**, the elapsed time, the number of messages and a **Copy Link** button (3) that copies the address of the view. Below it, the transcript updates as messages arrive, and the footer reminds the viewer that the page is read only.
+
+![Spectator view of a session in its second stage](../../img/teachers/live/02-spectator-stages.webp)
 
 Under the transcript the view adds what the student produced:
 
@@ -82,7 +84,7 @@ Under the transcript the view adds what the student produced:
 
 ### Activities with several stages
 
-When the activity has more than one stage, a bar under the header lists them.
+When the activity has more than one stage, a bar (2) under the header lists them.
 
 | Item | Meaning |
 |---|---|

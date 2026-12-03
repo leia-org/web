@@ -115,20 +115,22 @@ The assistant never changes your draft by itself. When it has finished, a **Prop
 
 1. Read the rows of the card, one for each component, for example **Create Problem**, **Create Behaviour** and **Reuse Persona**, plus a **LEIA title** row.
 2. Click the name of a field under a row to read its text.
-3. Press **Apply changes**. The line "Applied the proposed changes to the draft" appears and the preview fills in.
+3. Press **Apply changes** (6 in the card below). The line "Applied the proposed changes to the draft" appears and the preview fills in.
 4. Check that the chip of the preview reads **Ready to test** (2).
 5. Change the title (3) if you do not like the suggestion.
 
 **Test LEIA** (5) and **Review LEIA** (6) are now enabled.
 
-| Part of the card | Meaning |
-|---|---|
-| Row title | The action and the component. **Create** writes a new component, **Replace** writes a new one in place of the current one, **Edit** changes some fields of the current one and **Reuse** takes one from the library as it is. The component is **Problem**, **Behaviour**, **Persona** or **Rubric**. |
-| Names | The name of the component. A crossed-out name followed by an arrow is the component being replaced. A version such as `(v1.0.0)` marks a component reused from the library. |
-| Fields | Each new or changed field opens when you click it. A new component shows **Proposed**, an edited one shows **Before** and **After**. Instructions added at the end of a behaviour are listed with a plus sign. |
-| **Discard** | Drops the proposal. The draft stays as it was. |
-| **Ask for changes** | Moves the cursor to the message box, which now reads "What should change in the proposal?". Type what to change and send it to get a new card. |
-| **Apply changes** | Writes the proposal into the draft. |
+![Proposed draft changes card](../../img/teachers/create-leia/11-proposal-card.webp)
+
+| # | Part of the card | Meaning |
+|---|---|---|
+| 1 | Row title | The action and the component. **Create** writes a new component, **Replace** writes a new one in place of the current one, **Edit** changes some fields of the current one and **Reuse** takes one from the library as it is. The component is **Problem**, **Behaviour**, **Persona** or **Rubric**. |
+| 2 | Names | The name of the component. A crossed-out name followed by an arrow is the component being replaced. A version such as `(v1.0.0)` marks a component reused from the library. |
+| 3 | Fields | Each new or changed field opens when you click it. A new component shows **Proposed**, an edited one shows **Before** and **After**. Instructions added at the end of a behaviour are listed with a plus sign. |
+| 4 | **Discard** | Drops the proposal. The draft stays as it was. |
+| 5 | **Ask for changes** | Moves the cursor to the message box, which now reads "What should change in the proposal?". Type what to change and send it to get a new card. |
+| 6 | **Apply changes** | Writes the proposal into the draft. |
 
 If you edit the draft by hand while a card is waiting, the card is replaced by "The draft changed. Send a new message to request an updated proposal".
 
@@ -136,7 +138,7 @@ If you edit the draft by hand while a card is waiting, the card is replaced by "
 
 | # | Item | Meaning |
 |---|---|---|
-| 1 | Assistant chat | The conversation, where the **Proposed draft changes** card appears. This screenshot predates the card and shows the confirmation lines it replaced. |
+| 1 | Assistant chat | The conversation, where the **Proposed draft changes** card appears and, once you apply it, the line "Applied the proposed changes to the draft". |
 | 2 | **Ready to test** | The chip in the preview turns from **Draft** to **Ready to test** when the three components combine without errors. |
 | 3 | Title | The title suggested by the assistant. Edit it freely. Once you type your own title the assistant only changes it when you ask. |
 | 4 | **Add widget** | Appears in **Activity setup** as soon as a problem exists. |

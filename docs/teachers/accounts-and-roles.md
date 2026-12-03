@@ -113,6 +113,8 @@ The replications list opens. An instructor account stays on the page with the me
 
 ![Account menu](../img/teachers/accounts/05-account-menu.webp)
 
+The avatar (1) opens the menu (2).
+
 Administrators also see a **Users** entry in the sidebar that opens the user management page.
 
 ## Your profile
