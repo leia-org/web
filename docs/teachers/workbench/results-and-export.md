@@ -95,7 +95,7 @@ Three buttons switch the detail view.
 | View | Content |
 |---|---|
 | **Conversation** | The transcript, the evaluation, the flags and the submission described above. |
-| **Configuration** | A snapshot of how the replication and the LEIA were configured when the session ran. Name, duration, repeatable, form, mode, the solution switches, the solution format, the provider, the model and the audio settings. Useful when you change settings between groups. |
+| **Configuration** | Meant to show a snapshot of how the replication and the LEIA were configured when the session ran. No snapshot is stored at the moment, so the view reads "No replication configuration was stored for this conversation". |
 | **Data Usage** | Whether consent was required and what the student answered. For a session that ran without consent enabled the view reads "No data usage configuration was stored for this conversation". See [Data Usage](replication-settings.md#data-usage). |
 
 ![Configuration view](../../img/teachers/results/03-session-config.webp)
@@ -128,7 +128,7 @@ Automatic scores use 0 to 10, manual scores accept 0 to 100. Decide one scale fo
 1. Press **Download CSV** (4 in the conversations page above).
 2. Save the file, which is named after the replication.
 
-**Download CSV** produces one row per message, so a session with twenty messages occupies twenty rows that share the session columns. Each stage of a student is a session of its own, and the rows of one student are kept together, stage after stage.
+**Download CSV** produces one row per message, so a session with twenty messages occupies twenty rows that share the session columns. Each stage of a student is a session of its own, and the rows of one student are kept together, stage after stage. A session with no messages gets one row with "No messages" in **Message** and with **Is LEIA**, **Sender** and **Timestamp** empty.
 
 | Column | Content |
 |---|---|

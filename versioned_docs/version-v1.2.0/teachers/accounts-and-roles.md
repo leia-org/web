@@ -167,8 +167,8 @@ The **My LEIAs** link currently returns to the library.
 | See the behaviour text of other people's LEIAs | no | no | yes |
 | Manage users, global labels and system keys | no | no | yes |
 
-:::caution Instructors and the AI assistant
-The AI assistant always writes a new behaviour together with the persona and the problem. Because only the advanced and admin roles may create behaviours, an instructor account gets an error on **Finish LEIA** when the behaviour is new. Instructors can still design LEIAs by starting from an existing one with **Design from this** and leaving the behaviour untouched. The [quick start](../tutorials/create-leia/index.md) follows that path.
+:::caution Instructors and behaviours
+Only the advanced and admin roles may create behaviours. For an instructor the AI assistant writes the persona and the problem and reuses a behaviour of the library. If the behaviour of the draft is new, edited or renamed, **Finish LEIA** answers "Only advanced users and administrators can edit Behaviour resources. Select an existing Behaviour instead". Instructors can also start from an existing LEIA with **Design from this** and leave the behaviour untouched. The [quick start](../tutorials/create-leia/index.md) follows that path.
 :::
 
 Everything you create is **private** by default. Other users only see it once an administrator publishes it. Write to the LEIA team at [team@leia.ovh](mailto:team@leia.ovh) to ask for the advanced role or to have a LEIA published.

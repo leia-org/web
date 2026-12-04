@@ -317,8 +317,8 @@ The **Code preview** accordion of each component shows the exact JSON that will 
 3. Creates every component that is new or edited. Unchanged components taken from the library are reused.
 4. Creates the LEIA with version 1.0.0 and the supervisor settings if enabled.
 
-:::caution If Finish fails with "Failed to create problem resource"
-The server refuses a problem whose **Evaluation Prompt** is empty text, and the assistant can leave it empty. Go back to step 1, open the problem, write at least one line in **Evaluation Prompt**, save and finish again. An empty **Tooltip** has the same effect on the behaviour, with "Failed to create behaviour resource". An empty **Initial Solution** is accepted. Your work is kept in the draft.
+:::caution If Finish fails with "Failed to create behaviour resource"
+The server refuses a behaviour whose **Tooltip** is empty text. Go back to step 1, open the behaviour, write a tooltip, save and finish again. An empty **Evaluation Prompt** and an empty **Initial Solution** of the problem are accepted. Your work is kept in the draft.
 :::
 
 ### Open the new LEIA to students

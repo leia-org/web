@@ -40,7 +40,7 @@ Your administrator may have shared **system keys** with your account. They appea
 | **Ollama** | `ollama` | Open models served by an Ollama server you run yourself | Needs the **Base URL** of the server |
 | **ALMA** | `alma` | Models served by the ALMA platform of the University of Seville | Needs a Base URL and an ALMA key |
 
-The list of models offered for each provider is maintained by the platform, so it may change without any action on your part. Anthropic keys are accepted by the form but no model runs with them yet.
+The list of models offered for each provider is maintained by the platform, so it may change without any action on your part. **API Key Type** only offers the providers that have at least one model.
 
 ## Your keys
 

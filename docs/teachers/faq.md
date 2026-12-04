@@ -24,13 +24,13 @@ Honest answers to the questions teachers ask most, plus the limits of the curren
 
 **I registered but I cannot see Activities or enter the Workbench.** New accounts get the instructor role. Activities, replications and the whole Workbench need the advanced role. Ask the LEIA team at [team@leia.ovh](mailto:team@leia.ovh).
 
-**Finish LEIA fails with "Failed to create behaviour resource".** Your account is an instructor and the LEIA has a new behaviour. Only the advanced and admin roles can create behaviours. Use **Design from this** on an existing LEIA and leave the behaviour as it is, or ask for the advanced role.
+**Finish LEIA says "Only advanced users and administrators can edit Behaviour resources".** Your account is an instructor and the behaviour of the LEIA is new, edited or renamed. Only the advanced and admin roles can create behaviours. Use **Design from this** on an existing LEIA and leave the behaviour as it is, or ask for the advanced role.
 
 **Can I make my LEIA public?** Only administrators publish. Everything you create is private until then. Private LEIAs still work in your own replications.
 
 ## Designing
 
-**Finish LEIA fails with "Failed to create problem resource".** The most common cause is an empty **Evaluation Prompt**, which the assistant can leave empty. Open the problem and write at least one line in **Evaluation Prompt**. An empty **Initial Solution** is accepted. See [Persona, Problem and Behaviour fields](designer/components-reference.md#problem).
+**Finish LEIA fails with "Failed to create behaviour resource".** The server refuses a behaviour whose **Tooltip** is empty. Open the behaviour, write a tooltip, save and finish again. See [Persona, Problem and Behaviour fields](designer/components-reference.md#behaviour).
 
 **The assistant answered but my draft did not change.** The assistant only proposes. Read the **Proposed draft changes** card in the chat and press **Apply changes**. See [Review what the assistant proposes](designer/create-leia.md#review-what-the-assistant-proposes).
 
@@ -87,7 +87,8 @@ Honest answers to the questions teachers ask most, plus the limits of the curren
 - **A replication created while you have no default key starts with a model called "default"**, so the first activation fails with "Some Leias have invalid runner configurations". Pick a real model in every LEIA and save.
 - **The Configuration view of a session is empty**, "No replication configuration was stored for this conversation".
 - **The automatic transcript generator writes in Spanish** regardless of the language of the behaviour.
-- **The search of the replications list only looks at the replications already loaded.** The list loads ten at a time as you scroll, so scroll down before searching for an old one.
+- **Searching the replications list by code empties it**, with "No replications yet". The search only looks at names, so type part of the name.
+- **The replications list loads the oldest replications first**, ten at a time, and the sort order and the filters only work on the ones already loaded. Scroll to the end of the list, or search by name, when a recent replication is missing.
 
 If you find a problem that is not in this list, report it in [LEIA Community on Telegram](https://t.me/leia_community).
 

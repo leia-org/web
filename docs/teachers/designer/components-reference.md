@@ -92,7 +92,7 @@ The problem is the exercise. It holds what the student sees, what the LEIA knows
 5. Choose the **Solution Format** (8).
 6. Write the **Solution** (6). For a Mermaid format, check the diagram in the preview under the field.
 7. Write the **Initial Solution** (7), the text preloaded in the student's editor.
-8. Write the **Evaluation Prompt** (9). The server refuses an empty prompt when you finish, so write at least one line.
+8. Write the **Evaluation Prompt** (9), or leave it empty to have the submission compared with the solution.
 9. Choose the **Process** (10).
 10. Add **Widgets & tools** (11) if the exercise needs them. See [Code editor widget](widgets.md).
 11. Press **Save** (12).
@@ -111,14 +111,10 @@ The **Problem** card shows the new values.
 | 6 | **Solution** | The reference answer used by the automatic evaluation. For a Mermaid format a live preview of the diagram appears under the field. |
 | 7 | **Initial Solution** | Text that is preloaded in the student's editor, for example a skeleton of the expected diagram or document. It can be left empty. |
 | 8 | **Solution Format** | How the student writes the solution. See [the formats](#solution-formats). |
-| 9 | **Evaluation Prompt** | Instructions for the grader. Say what matters, what is optional and how strict to be. Without it the grader simply compares the submission with the solution. Empty text is refused when you finish, see the caution below. |
+| 9 | **Evaluation Prompt** | Instructions for the grader. Say what matters, what is optional and how strict to be. Without it the grader simply compares the submission with the solution. |
 | 10 | **Process** | The kind of activity. See [the processes](#processes). |
 | 11 | **Widgets & tools** | Extra panels for the student, such as the code editor. See [Code editor widget](widgets.md). |
 | 12 | **Save** | Keeps the changes in the draft. |
-
-:::caution Empty Evaluation Prompt
-The server refuses a problem whose **Evaluation Prompt** is empty text. If **Finish LEIA** fails with "Failed to create problem resource", open the problem and write at least one line in the field. An empty **Initial Solution** is accepted.
-:::
 
 ### Download the statement as a PDF
 

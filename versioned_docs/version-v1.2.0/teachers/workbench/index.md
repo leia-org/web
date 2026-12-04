@@ -52,7 +52,7 @@ If you came from a link such as **Replicate** in the Designer, you are sent to t
 ### Find a replication
 
 1. Choose **Replications** in the sidebar (1).
-2. Type part of the name or the code in **Search replications** (2). It only filters the replications already loaded, so scroll down to load more.
+2. Type part of the name in **Search replications** (2). The search looks through the names of all your replications. Do not type the code: the list ends up empty.
 3. Press **Open filters** (3) to narrow the list or change its order.
 4. Click a replication (4). The detail panel (5) shows its state and its code.
 5. Press **Open** (6), **Live** (7) or **Conversations** (8).
@@ -62,7 +62,7 @@ If you came from a link such as **Replicate** in the Designer, you are sent to t
 | # | Control | What it does |
 |---|---|---|
 | 1 | Sidebar | **Replications**, **Experiments** and **API Keys** under Workspace, **Logout** under Admin. |
-| 2 | **Search replications** | Filters the loaded list by name and code. |
+| 2 | **Search replications** | Looks for the text in the names of all your replications, not only in the ones already loaded. A code does not work here: the list ends up empty, with "No replications yet". |
 | 3 | **Open filters** | Status (**Active** or **Inactive**), **Repeatable** or **Single-run**, **Has time limit** or **Untimed**, and the sort order, **Name**, **Last updated** (the default), **Created**, **Code** or **Status**. |
 | 4 | A replication | A green dot means students can join. The line shows the experiment, the time limit and whether it is repeatable, then the code and the time of the last change. |
 | 5 | Detail panel | The state, the code, the experiment, the duration, the repeatable flag and the dates. |
@@ -72,8 +72,8 @@ If you came from a link such as **Replicate** in the Designer, you are sent to t
 
 Administrators see every replication with the email of its owner. Advanced users see only their own, under the title **My replications**. The list panel can be widened by dragging its edge.
 
-:::caution The list loads ten replications at a time
-The list is sorted by last update and loads ten more replications each time you scroll to its bottom. The search box only filters the replications already loaded, so an old replication may not appear until you have scrolled far enough.
+:::caution The list loads the oldest replications first
+The list fetches ten replications at a time, oldest first, and fetches ten more when you scroll near its bottom. It keeps fetching on its own until the panel can scroll. The sort order and the filters only work on the replications already loaded, so **Last updated** may not put your latest replication on top until you have scrolled far enough. If a replication seems to be missing, scroll to the end of the list or search for its name.
 :::
 
 **New Replication** at the top right goes to the experiments list.
