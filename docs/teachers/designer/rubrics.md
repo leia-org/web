@@ -28,6 +28,20 @@ A rubric is a second way to grade, next to the reference solution of the problem
 
 A rubric belongs to the LEIA. It is optional, and a LEIA has at most one.
 
+This video adds a rubric to a LEIA with the assistant, opens it in the editor and finishes the LEIA, then sets a replication to grade with it and shows the result a student and the teacher read (just under 3 minutes, no sound, the waits for the AI are sped up). It uses `docs-demo-library-booking-rubric`, a LEIA made for this documentation.
+
+<video
+  controls
+  muted
+  playsInline
+  preload="metadata"
+  width="100%"
+  poster={require('../../img/teachers/rubrics/rubric-poster.webp').default}
+  aria-label="Video: adding a rubric to a LEIA, grading a replication with it and reading the rubric evaluation">
+  <source src={require('../../img/teachers/rubrics/rubric.mp4').default} type="video/mp4" />
+  Your browser cannot play this video. Follow the steps below.
+</video>
+
 ## What a rubric contains
 
 | Part | What it is |

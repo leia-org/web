@@ -24,6 +24,20 @@ If you want a new exercise similar to one that already exists, start from a [fea
 
 A guessing game is the simplest LEIA and a good first activity for a class that has never used the platform. The example is a secret word game. The character thinks of a word, the student asks questions that can only be answered with yes or no, and wins by naming the word.
 
+This video plays the featured secret word game from the Designer with **Test LEIA**, guesses the word and grades it in the **Solution Editor** (just over a minute, no sound, the waits for the AI are sped up). See [Featured LEIAs](../featured-leias/game-secret-word.md).
+
+<video
+  controls
+  muted
+  playsInline
+  preload="metadata"
+  width="100%"
+  poster={require('../img/featured-leias/secret-word-test-poster.webp').default}
+  aria-label="Video: playing the secret word game with Test LEIA and grading the guessed word">
+  <source src={require('../img/featured-leias/secret-word-test.mp4').default} type="video/mp4" />
+  Your browser cannot play this video. Follow the steps below.
+</video>
+
 ## What you need
 
 - An account with the advanced role, or an instructor account and a public game LEIA to design from.

@@ -25,6 +25,20 @@ If you want a new exercise similar to one that already exists, start from a [fea
 
 In a MultiLEIA activity the student talks to several characters in the same chat. An orchestrator decides which character answers each message, so a meeting with a client and an IT manager, a focus group of users or a team retrospective become possible. The example puts Helen Park, the library manager, and Omar Haddad, the IT manager of the university, in one requirements meeting.
 
+This video builds the meeting from the two LEIAs, replicates it and tries it with **Test activity** (2.5 minutes, no sound, the waits for the AI are sped up). It uses `docs-demo-library-group-meeting`, an activity made for this documentation.
+
+<video
+  controls
+  muted
+  playsInline
+  preload="metadata"
+  width="100%"
+  poster={require('../img/tutorials/multi-leia/multi-leia-poster.webp').default}
+  aria-label="Video: building a MultiLEIA activity with two characters, replicating it and trying the meeting">
+  <source src={require('../img/tutorials/multi-leia/multi-leia.mp4').default} type="video/mp4" />
+  Your browser cannot play this video. Follow the steps below.
+</video>
+
 ## What you need
 
 - An account with the advanced role.
