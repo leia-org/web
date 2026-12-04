@@ -19,12 +19,12 @@ const Hero: React.FC = () => {
   })
   const universityItems = universities as Array<{ name: string; icon: string }>
   const leiasItems = leias as Array<{ name: string; description: string; image: string; link: string }>
-  const featureTemplates: Array<{ id: number; title: string; description: string; gifs: Clip[] }> = [
+  const featureTemplates: Array<{ id: number; title: string; description: string; clips: Clip[] }> = [
     {
       id: 1,
       title: 'Design your LEIA',
       description: 'Describe your activity to the AI assistant and it writes the character, its behaviour and the exercise for you, or start from an existing LEIA with Design from this. Then test your LEIA and add it to an activity.',
-      gifs: [
+      clips: [
         clip('design-assistant', 'The AI assistant writing a new LEIA'),
         clip('design-from-this', 'A new LEIA started from an existing one with Design from this'),
       ],
@@ -33,23 +33,23 @@ const Hero: React.FC = () => {
       id: 2,
       title: 'Configure your Activity',
       description: 'Replicate the activity in the Workbench for your class: choose the model of each LEIA, ask for a solution and grade it automatically, set a time limit and share the code with your students.',
-      gifs: [clip('configure-replication', 'A replication being created and configured in the Workbench')],
+      clips: [clip('configure-replication', 'A replication being created and configured in the Workbench')],
     },
     {
       id: 3,
       title: 'Interaction with the LEIA',
       description: 'Students join with a code, talk to the LEIA in natural language and submit their answers, which are graded automatically with feedback.',
-      gifs: [clip('student-session', 'A student talking to the LEIA, submitting a diagram and reading the evaluation')],
+      clips: [clip('student-session', 'A student talking to the LEIA, submitting a diagram and reading the evaluation')],
     },
   ]
-  const [activeGifByTemplate, setActiveGifByTemplate] = React.useState<Record<number, number>>(
+  const [activeClipByTemplate, setActiveClipByTemplate] = React.useState<Record<number, number>>(
     () => Object.fromEntries(featureTemplates.map((template) => [template.id, 0])),
   )
   const [activeLeiaIndex, setActiveLeiaIndex] = React.useState(0)
 
-  const goToGif = (templateId: number, total: number, direction: 'next' | 'prev') => {
+  const goToClip = (templateId: number, total: number, direction: 'next' | 'prev') => {
     if (total <= 1) return
-    setActiveGifByTemplate((previous) => {
+    setActiveClipByTemplate((previous) => {
       const current = previous[templateId] ?? 0
       const nextIndex = direction === 'next'
         ? (current + 1) % total
@@ -258,10 +258,10 @@ const Hero: React.FC = () => {
                       <div className="relative h-52 md:h-56">
                         <AnimatePresence mode="sync" initial={false}>
                           <motion.video
-                            key={`${template.id}-${activeGifByTemplate[template.id] ?? 0}`}
-                            src={template.gifs[activeGifByTemplate[template.id] ?? 0].src}
-                            poster={template.gifs[activeGifByTemplate[template.id] ?? 0].poster}
-                            aria-label={template.gifs[activeGifByTemplate[template.id] ?? 0].label}
+                            key={`${template.id}-${activeClipByTemplate[template.id] ?? 0}`}
+                            src={template.clips[activeClipByTemplate[template.id] ?? 0].src}
+                            poster={template.clips[activeClipByTemplate[template.id] ?? 0].poster}
+                            aria-label={template.clips[activeClipByTemplate[template.id] ?? 0].label}
                             className="absolute inset-0 w-full h-full object-cover bg-white"
                             autoPlay={!reduceMotion}
                             controls={!!reduceMotion}
@@ -277,22 +277,22 @@ const Hero: React.FC = () => {
                         </AnimatePresence>
                       </div>
 
-                      { template.gifs.length>1 && (<button 
+                      { template.clips.length>1 && (<button 
                         type="button"
-                        onClick={() => goToGif(template.id, template.gifs.length, 'prev')}
+                        onClick={() => goToClip(template.id, template.clips.length, 'prev')}
                         className="absolute left-2 top-1/2 -translate-y-1/2 p-0 bg-transparent border-0 shadow-none text-black transition-transform hover:scale-110 disabled:opacity-30 disabled:cursor-not-allowed focus:outline-none"
-                        disabled={template.gifs.length <= 1}
-                        aria-label={`Previous gif for ${template.title}`}
+                        disabled={template.clips.length <= 1}
+                        aria-label={`Previous clip for ${template.title}`}
                       >
                         <ChevronLeft size={32} strokeWidth={2.5} />
                       </button>)}
 
-                      { template.gifs.length>1 && (<button
+                      { template.clips.length>1 && (<button
                         type="button"
-                        onClick={() => goToGif(template.id, template.gifs.length, 'next')}
+                        onClick={() => goToClip(template.id, template.clips.length, 'next')}
                         className="absolute right-2 top-1/2 -translate-y-1/2 p-0 bg-transparent border-0 shadow-none text-black transition-transform hover:scale-110 disabled:opacity-30 disabled:cursor-not-allowed focus:outline-none"
-                        disabled={template.gifs.length <= 1}
-                        aria-label={`Next gif for ${template.title}`}
+                        disabled={template.clips.length <= 1}
+                        aria-label={`Next clip for ${template.title}`}
                       >
                         <ChevronRight size={32} strokeWidth={2.5} />
                       </button>)}

@@ -135,7 +135,7 @@ When the stages of the activity are not complete, the preview shows "Cannot repl
 | 2 | **Create** | Creates the replication and opens its workspace. |
 | 3 | **Cancel** | Closes the dialog. |
 
-A replication starts **inactive**, **not repeatable**, **untimed** and in English. Its LEIAs are preconfigured with your default API key, but the model must be chosen and saved in every LEIA before the replication can be activated. See [LEIA settings in a replication](leia-settings.md#runner). Everything else is adjustable in the workspace.
+A replication starts **inactive**, **not repeatable**, **untimed** and in English. Its LEIAs are preconfigured with your default API key and the model of that key, so the replication can be activated as it is. Without a default key, choose and save a model in every LEIA first. See [LEIA settings in a replication](leia-settings.md#runner). Everything else is adjustable in the workspace.
 
 :::tip The short way
 **Quick replication** in the Designer library does all of this for a single LEIA in one click, including an activity named after the LEIA. Use the Workbench route when an activity has several LEIAs or when you want several replications of the same activity.

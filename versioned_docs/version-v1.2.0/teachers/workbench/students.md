@@ -30,7 +30,7 @@ This page follows a student from the join code to the end of the activity, so yo
 
 Every activity runs as one or more **stages**. A plain activity has a single stage, so students see "Stage 1" on their screens even when you never touched the stages of the activity. See [Activities with several stages](#activities-with-several-stages) for what changes when there are more.
 
-This video follows one student through a whole session, from the join code to the evaluation (about 2 minutes, no sound, the waits for the AI are sped up). It uses the replication `docs-demo-library-booking-supervised` and the identifier `docs-demo-maria@example.com`, both made for this documentation. It was recorded before the stage screens described below existed, so some buttons carry their previous names.
+This video follows one student through a whole session, from the join code and the stage screen to the evaluation, and then tries to join again (just over 1.5 minutes, no sound, the waits for the AI are sped up). It uses the replication `docs-demo-library-booking-supervised` and the identifier `docs-demo-lucia@example.com`, both made for this documentation.
 
 <video
   controls
@@ -39,7 +39,7 @@ This video follows one student through a whole session, from the join code to th
   preload="metadata"
   width="100%"
   poster={require('../../img/teachers/students/student-session-poster.webp').default}
-  aria-label="Video: a student joins a replication, talks to the LEIA, submits a diagram and reads the evaluation">
+  aria-label="Video: a student joins a replication, starts the stage, talks to the LEIA, sends a diagram and reads the evaluation">
   <source src={require('../../img/teachers/students/student-session.mp4').default} type="video/mp4" />
   Your browser cannot play this video. Follow the steps below.
 </video>
@@ -111,12 +111,14 @@ The student answers once. Later stages of the same activity keep the answer. Ses
 
 Each stage opens with a screen titled **Stage 1**, **Stage 2** and so on. The conversation does not start until the student presses the button, but the timer of the stage is already counting.
 
-| Item | What it is |
-|---|---|
-| Progress strip | One block per stage with its state, **Ready to start**, **In progress**, **Completed** or **Upcoming**, and the steps of the stage: **Conversation** or **Review transcript**, then **Send solution** when the stage asks for one. The same strip stays at the top of the chat and of the editor. |
-| **What you'll do** | The **Description** of the problem, followed by one line on how the stage works: talk in the chat, use the microphone in voice modes, or review a transcript. When a solution is asked for, a line says that the editor comes after the conversation. |
-| **Start Stage 1** | Opens the chat. In voice modes the audio connects at this moment. |
-| **Time remaining** | The countdown, shown only when the replication has a **Duration**. |
+![Stage screen of the student](../../img/teachers/students/02-stage-screen.webp)
+
+| # | Item | What it is |
+|---|---|---|
+| 1 | Progress strip | One block per stage with its state, **Ready to start**, **In progress**, **Completed** or **Upcoming**, and the steps of the stage: **Conversation** or **Review transcript**, then **Send solution** when the stage asks for one. The same strip stays at the top of the chat and of the editor. |
+| 2 | **What you'll do** | The **Description** of the problem, followed by one line on how the stage works: talk in the chat, use the microphone in voice modes, or review a transcript. When a solution is asked for, a line says that the editor comes after the conversation. |
+| 3 | **Start Stage 1** | Opens the chat. In voice modes the audio connects at this moment. |
+| 4 | **Time remaining** | The countdown, shown only when the replication has a **Duration**. |
 
 Once the student has pressed the button, reloading the page goes straight to the chat.
 
@@ -166,7 +168,7 @@ A LEIA in [transcription mode](../designer/activities.md#transcription-mode) has
 | 2 | Test strip | "not run yet — ask LEIA to check your code" until the LEIA runs the tests, then the number of passed tests and the failures with the expected and obtained values. |
 | 3 | **Continue to solution** | Opens the solution editor with the code of the widget already in it, ready to send. |
 
-There is no run button. Students ask the LEIA to check their code, the LEIA runs the tests and answers with hints, as Ada does in the example after four of five tests passed.
+There is no run button. Students ask the LEIA to check their code, the LEIA runs the tests and answers with hints, as Nora does in the example after five of six tests passed.
 
 ### MultiLEIA
 
@@ -201,7 +203,9 @@ The completion screen appears, with the evaluation when **Automatic evaluation**
 
 The progress strip is at the top left here too, with **Send solution** as the step in progress.
 
-The **Send your solution?** dialog says "Sending your solution completes this activity", or "Sending your solution completes Stage 1. Stage 2 comes next." when another stage follows. **Send solution** submits, **Cancel** returns to the editor.
+![Send your solution dialog](../../img/teachers/students/09b-send-solution-dialog.webp)
+
+The **Send your solution?** dialog says "Sending your solution completes this activity", or "Sending your solution completes Stage 1. Stage 2 comes next." when another stage follows. **Send solution** (1) submits, **Cancel** (2) returns to the editor.
 
 ### When the time runs out
 
@@ -219,15 +223,17 @@ The timer counts for each stage, from the moment the stage was opened.
 
 The chat or the editor is replaced by a completion screen. Its title is **Activity complete** after the last stage, with the line "Thank you for completing the activity", and **Stage 1 completed** when another stage follows.
 
-| Item | What it is |
-|---|---|
-| Notice | "Your solution was submitted", or one of the two time messages above. |
-| **Evaluation** | The automatic evaluation, when **Automatic evaluation** and **Show solution & evaluation** are on. If it fails to load, **Retry evaluation** asks again. |
-| **Review your solution and the reference** | Opens the editor in read-only form with the reference **Problem Solution** next to **Your Solution**. **Back to completion** returns. When **Show solution & evaluation** is off the button reads **Review your solution** and the reference is not shown. |
-| Conversation viewer link | A link to a read-only view of the conversation, valid for one year, with a **Copy link** button. Students can keep it or hand it in. It appears after the last stage only. |
-| **Open feedback form** | Opens the questionnaire. Shown after the last stage, only when the replication has an **External form URL**. |
-| **Back to home** | Returns to the login page. Shown after the last stage. |
-| **Continue to Stage 2** | Opens the next stage. Shown instead of the two buttons above when another stage follows. |
+![Completion screen with the evaluation](../../img/teachers/students/10-evaluation.webp)
+
+| # | Item | What it is |
+|---|---|---|
+| 1 | Notice | "Your solution was submitted", or one of the two time messages above. |
+| 2 | **Evaluation** | The automatic evaluation, when **Automatic evaluation** and **Show solution & evaluation** are on. If it fails to load, **Retry evaluation** asks again. |
+| 3 | Conversation viewer link | A link to a read-only view of the conversation, valid for one year, with a **Copy link** button. Students can keep it or hand it in. It appears after the last stage only. |
+| 4 | **Review your solution and the reference** | Opens the editor in read-only form with the reference **Problem Solution** next to **Your Solution**. **Back to completion** returns. When **Show solution & evaluation** is off the button reads **Review your solution** and the reference is not shown. |
+| | **Open feedback form** | Opens the questionnaire. Shown after the last stage, only when the replication has an **External form URL**. |
+| 5 | **Back to home** | Returns to the login page. Shown after the last stage. |
+| | **Continue to Stage 2** | Opens the next stage. Shown instead of **Open feedback form** and **Back to home** when another stage follows. |
 
 A student who reopens the address of a finished chat sees this completion screen again.
 
@@ -239,10 +245,28 @@ A student who enters the code again after finishing is stopped at the login form
 
 When the [activity has more than one stage](../designer/activities.md#conversation-flow), the student goes through them in order, each with its own stage screen, conversation, optional solution and completion screen.
 
+This video shows an activity with two stages. After a short look at how the teacher set it up, a student finishes stage 1, moves on to stage 2, opens the conversation and the solution of stage 1 from there and completes the activity (2.5 minutes, no sound, the waits for the AI are sped up). It uses the replication `docs-demo-library-two-rounds` and the identifier `docs-demo-nora@example.com`, both made for this documentation.
+
+<video
+  controls
+  muted
+  playsInline
+  preload="metadata"
+  width="100%"
+  poster={require('../../img/teachers/activities/two-stages-poster.webp').default}
+  aria-label="Video: a student goes through an activity with two stages and looks back at the first one">
+  <source src={require('../../img/teachers/activities/two-stages.mp4').default} type="video/mp4" />
+  Your browser cannot play this video. Follow the steps below.
+</video>
+
 1. The student finishes Stage 1 and reads its completion screen, **Stage 1 completed**, "Stage 2 is next".
 2. The student presses **Continue to Stage 2**.
 3. The stage screen of Stage 2 opens with the line "Stage 1 is complete. You're about to start a new task."
 4. The student presses **Start Stage 2** and works as before.
+
+![Stage 1 completed screen](../../img/teachers/students/12-stage-completed.webp)
+
+The completion screen of a stage that is not the last one shows every stage in the progress strip (1), the notice (2), the evaluation (3), the review button (4) and **Continue to Stage 2** (5).
 
 The timer starts again in every stage. A student who leaves between two stages and joins again with the same email is taken to the next stage.
 
@@ -252,8 +276,10 @@ You decide in the replication whether students can look back, with the [Previous
 
 | Button | What it opens |
 |---|---|
-| **Conversation** | A floating panel with the messages of the earlier stage, read only. When that stage was a transcription behind an external link, the panel says "Stage 1 used an external transcription" and offers **Open Transcription**. |
-| **Submitted solution** | A floating panel with what the student sent in the earlier stage and a button to copy it. It says "No solution was submitted in Stage 1" when there was none. |
+| **Conversation** (1) | A floating panel (3) with the messages of the earlier stage, read only. When that stage was a transcription behind an external link, the panel says "Stage 1 used an external transcription" and offers **Open Transcription**. |
+| **Submitted solution** (2) | A floating panel (4) with what the student sent in the earlier stage, drawn when it is a diagram, and a button to copy it. It says "No solution was submitted in Stage 1" when there was none. |
+
+![Previous stage panels in the chat of stage 2](../../img/teachers/students/13-previous-stage-panels.webp)
 
 Both panels can be dragged and closed, and stay open while the student writes.
 

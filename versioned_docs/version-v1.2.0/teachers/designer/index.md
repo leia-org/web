@@ -152,7 +152,7 @@ When the LEIA has a code editor widget the popover adds the note "This activity 
 | # | Control | What it does |
 |---|---|---|
 | 1 | Tabs | **Problem** shows the description, the details, the solution, the initial solution, the evaluation prompt and the process. **Persona** shows the character sheet. **Infographics** shows the two generated images. A **Rubric** tab appears when the LEIA has an [evaluation rubric](rubrics.md). Administrators and advanced users also see a **Behaviour** tab, which lists under **Conversation Dynamics** the dynamics the behaviour has turned on, such as **LEIA Speaks First** with its first message or **Stopping Condition** with its condition. |
-| 2 | **Regenerate all** | Creates new avatar and infographic images with a Gemini key. The arrow next to it lets you choose which images to regenerate. |
+| 2 | **Regenerate 5 images** | Creates new avatar and infographic images with a Gemini key. The number is how many images the LEIA has. The arrow next to it lets you choose which images to regenerate. On a LEIA that is not yours the button reads **No images to regenerate**. |
 | 3 | Content | Everything is read only. To change something, use **Design from this** and save a new LEIA. |
 
 The two infographics are a summary of the exercise for students and a version with the solution for you. In the Workbench you decide whether students may open the student version during the activity. See [LEIA settings in a replication](../workbench/leia-settings.md).

@@ -52,11 +52,15 @@ The assistant only proposes a rubric after you have pressed **Add evaluation rub
 
 Click the **Rubric** card. The **Edit rubric** dialog has the editor on the left and a **Preview** on the right.
 
-1. Type the **Rubric name**.
-2. Write the **Evaluation prompt** if you need one. Type `{{` to pick a placeholder from a list.
-3. Write the sections in the **Markdown** tab, or switch to **JSON**.
-4. Check the **Preview**.
-5. Press **Save rubric**.
+1. Type the **Rubric name** (1).
+2. Write the **Evaluation prompt** (2) if you need one. Type `{{` to pick a placeholder from a list.
+3. Write the sections in the **Markdown** tab (3), or switch to **JSON**.
+4. Check the **Preview** (4).
+5. Press **Save rubric** (5).
+
+![Edit rubric dialog](../../img/teachers/rubrics/01-rubric-editor.webp)
+
+The dialog opens with a starter rubric of one section and one criterion, shown in the screenshot. Replace it with your own.
 
 In the **Markdown** tab each section is a heading followed by a table.
 

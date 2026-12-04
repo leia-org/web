@@ -29,7 +29,7 @@ A widget is an extra panel mounted next to the chat. The platform currently offe
 
 Widgets belong to the **problem**. They are configured in the **Activity setup** panel of the design screen, and the same panel appears at the bottom of the problem editor.
 
-This video adds the editor to a new LEIA, configures its problem, tests and tools, and tries it as a student (under 3 minutes, no sound, the waits for the AI are sped up). The LEIA in it, `docs-demo-palindrome-js-tutor`, was made for this documentation and is not in the library.
+This video adds the editor to a new LEIA, chooses the language, configures the problem, the tests and the tools, and tries it as a student (under 3 minutes, no sound, the waits for the AI are sped up). The LEIA in it, a palindrome tutor, was made for this documentation and is discarded at the end, so it is not in the library.
 
 <video
   controls

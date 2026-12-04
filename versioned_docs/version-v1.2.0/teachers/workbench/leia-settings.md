@@ -38,14 +38,14 @@ The **LEIAs** section of a replication lists every LEIA of the activity under th
 1. Choose **LEIAs** in the sub-menu of the replication and open the LEIA.
 2. Turn on **Ask for student solution** (4).
 3. Set **Automatic evaluation** (5) to **Classic** or **Rubric** if the language model should grade it.
-4. Leave **Show solution & evaluation** on if students should read the result.
+4. Leave **Show solution & evaluation** (6) on if students should read the result.
 
 The three settings are saved at once.
 
 ### Offer the infographic
 
-1. Turn on **Show during exercise** (6). It is disabled when the LEIA has no infographic. To generate one, see [Regenerate the images](../designer/index.md#regenerate-the-images).
-2. Press **View solution** (7) to read the version with the solution, which is for you only.
+1. Turn on **Show during exercise** (7). It is disabled when the LEIA has no infographic. To generate one, see [Regenerate the images](../designer/index.md#regenerate-the-images).
+2. Press **View solution** (8) to read the version with the solution, which is for you only.
 
 Students get a **Guidance** button in the chat.
 
@@ -61,13 +61,13 @@ The run never appears in the results.
 | # | Control | What it does |
 |---|---|---|
 | 1 | **View content** | Opens a drawer with the persona, the behaviour and the problem of the LEIA, and a **Raw JSON** tab. |
-| 2 | **Test activity** | Starts the whole activity for you in a new tab, from its first stage. Test runs never appear in the results, unlike sessions started with the **Demo / test link** of the replication. If the runner block has unsaved changes you are asked to save first. The button now sits at the top of the page, next to **Stage 1 of 1**; the screenshot shows the earlier **Test session** button of each LEIA. |
+| 2 | **Test activity** | Starts the whole activity for you in a new tab, from its first stage. Test runs never appear in the results, unlike sessions started with the **Demo / test link** of the replication. If the runner block has unsaved changes you are asked to save first. |
 | 3 | **Mode** and **Sessions** | The mode of the LEIA in the activity (**standard** or **transcription**) and how many sessions it has run. |
 | 4 | **Ask for student solution** | When on, the student's main button becomes **Continue to solution** and the stage ends with a submission. When off, the student simply presses **Finish Stage 1**. The switch is locked on when a later stage uses the solution of this one, or when the rubric of the LEIA needs the solution. |
 | 5 | **Automatic evaluation** | **Off**, **Classic** or **Rubric**. **Classic** grades the submission against the problem's solution. **Rubric** grades with the [rubric](../designer/rubrics.md) of the LEIA, and grades the conversation alone when no solution is asked for. An option is disabled when the LEIA has no reference solution or no rubric. |
-| | **Show solution & evaluation** | Whether the student sees the evaluation and the reference solution after submitting. It reads **Show evaluation** with a rubric and no solution. |
-| 6 | **Show during exercise** | Lets the student open the student infographic from a **Guidance** button in the chat. Disabled when the LEIA has no infographic. |
-| 7 | **Instructor solution** | **View solution** opens the infographic with the solution, for you only. |
+| 6 | **Show solution & evaluation** | Whether the student sees the evaluation and the reference solution after submitting. It reads **Show evaluation** with a rubric and no solution. |
+| 7 | **Show during exercise** | Lets the student open the student infographic from a **Guidance** button in the chat. Disabled when the LEIA has no infographic. |
+| 8 | **Instructor solution** | **View solution** opens the infographic with the solution, for you only. |
 
 The infographics are generated in the Designer, from the **View** dialog of the library. When they are missing the page says "No infographic is available for this LEIA. Open it in Designer and generate the infographic assets before configuring them here."
 
@@ -77,11 +77,13 @@ In a MultiLEIA stage a banner **MultiLEIA activity** summarises the flow: the pr
 
 From the second stage on, the page of a LEIA has a block **Stage 2 · Previous stage buttons**. It decides whether the students of that stage can look back at an earlier one. See [Looking back at the previous stage](students.md#looking-back-at-the-previous-stage) for what they get.
 
-1. Choose the **Source stage**.
-2. Set the **Conversation button** to **Off**, **Chat**, **Editor** or **Chat & Editor**.
-3. Set the **Submitted solution button** in the same way.
+1. Choose the **Source stage** (1).
+2. Set the **Conversation button** (2) to **Off**, **Chat**, **Editor** or **Chat & Editor**.
+3. Set the **Submitted solution button** (3) in the same way.
 
 Each change is saved at once.
+
+![Previous stage buttons of a LEIA in stage 2](../../img/teachers/leia-settings/03-previous-stage-buttons.webp)
 
 | Control | What it does |
 |---|---|
