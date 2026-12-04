@@ -71,7 +71,7 @@ This video opens the conversations of a replication, reads one session with its 
 4. Scroll down to **Supervisor flags** and **Submitted result**, when they have content.
 5. Press **Configuration** or **Data Usage** to switch the detail view, and **Conversation** to come back.
 
-In an activity with several stages, the detail has one chip per stage, **Stage 1 · name of the LEIA**, **Stage 2 · name of the LEIA**. Click a chip to read the transcript, the evaluation, the flags and the submission of that stage. Each stage has its own score.
+The line under the student identifier gives the start and finish times and the name of the LEIA. In an activity with several stages, the detail has one chip per stage, **Stage 1 · name of the LEIA**, **Stage 2 · name of the LEIA**. Click a chip to read the transcript, the evaluation, the flags and the submission of that stage. Each stage has its own score.
 
 ![Session detail](../../img/teachers/results/02-session-detail.webp)
 
