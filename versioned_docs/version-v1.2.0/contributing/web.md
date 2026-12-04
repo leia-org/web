@@ -88,6 +88,7 @@ web/
 │   ├── img/                     # Logo, favicon, social card
 │   ├── landing-clips/           # Video clips of the landing page
 │   ├── leias_images/            # Pictures of the LEIAs on the landing page
+│   ├── team/                    # Photos of the Team page without a GitHub avatar
 │   └── universities_images/     # Logos of the universities
 ├── .github/
 │   ├── workflows/               # ci.yml (pull requests) and deploy.yml (publication)
