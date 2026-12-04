@@ -27,9 +27,9 @@ The featured LEIAs are the nine LEIAs the LEIA team maintains as examples of wha
 Every page of this section describes one LEIA: who you talk to, what you have to do, how the LEIA behaves, the instructions students see and the links to try it in text and in voice.
 
 :::tip How the demo links work
-The links below open the Workbench with the activity code and a demo identity already filled in. Press **Start session**, read the instructions and press **Continue Task**. Every visit creates a fresh throwaway student, so you can start over as many times as you like and nothing you do is tied to you. The **Try typing** box under the chat suggests a good first message.
+The links below open the Workbench with the activity code and a demo identity already filled in. Press **Start session**, read what the activity asks for and press **Start Stage 1**. Every visit creates a fresh throwaway student, so you can start over as many times as you like and nothing you do is tied to you. The **Try typing** box under the chat suggests a good first message.
 
-The **voice** demos need a microphone. The chat is replaced by a stage with the character's avatar: unmute, speak, and the LEIA answers aloud. The microphone is unmuted when you close the instructions.
+The **voice** demos need a microphone. The chat is replaced by a full-screen view with the character's avatar: speak, and the LEIA answers aloud. The audio connects when you press **Start Stage 1**, so allow the microphone when the browser asks.
 :::
 
 ## Programming
@@ -59,8 +59,8 @@ The **voice** demos need a microphone. The chat is replaced by a stage with the 
 ## What all of them share
 
 - **One LEIA, one activity.** Each demo is a replication with a single LEIA, so the link always opens the same character. The text and voice demos of a LEIA share the same persona, problem and behaviour; only the Workbench settings differ.
-- **Instructions first.** The activity opens with an **Instructions** dialog that holds the problem description quoted on each page. The **Instructions** button in the header reopens it.
-- **A deliverable at the end.** Every demo asks for a solution when you press the main button in the header (**Go to Editor** or **Send Solution**) and grades it with the language model. The pages say what each LEIA expects; in the game it is simply the word you guessed.
+- **Instructions first.** The activity opens with a **Stage 1** screen that holds the problem description quoted on each page. The **Instructions** button in the header shows it again.
+- **A deliverable at the end.** Every demo asks for a solution: press the main button in the header, **Continue to solution**, then **Send solution** in the editor. The language model grades it. The pages say what each LEIA expects; in the game it is simply the word you guessed.
 - **Voice is the Luke mode.** The voice demos use the **Luke** audio mode described in [LEIA settings](../teachers/workbench/leia-settings.md#voice). The coding LEIAs keep their code editor next to the avatar.
 
 ## Use a featured LEIA in your own course

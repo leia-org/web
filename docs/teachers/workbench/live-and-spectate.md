@@ -35,9 +35,7 @@ The **Live** section of a replication shows the sessions as they happen. You see
 
 **Live** on the replications list and on the Conversations page opens it too.
 
-:::caution Advanced accounts and the dashboard
-In the development version the dashboard only sends the login token for administrator accounts. An advanced account that opens it directly is sent back to the replications list. The workaround is the share link. Turn on **Shared access** in the **General** section, press **Copy share link**, and open that link, which carries a token the dashboard accepts. The link keeps working for the Live and Conversations pages of that replication.
-:::
+A colleague without access to the replication can open the dashboard through the share link. Turn on **Shared access** in the **General** section and press **Copy share link**. The link works for the Live and Conversations pages of that replication.
 
 ### Follow a session
 
@@ -58,8 +56,6 @@ In the development version the dashboard only sends the login token for administ
 3. Press **Copy to clipboard**.
 4. Send the link or open it on the projector. It works for one hour.
 
-If **Watch live** or **Share link** shows "Failed to generate spectate link", the spectator view is not available. Close the blank tab if one opened, and read the conversation in [Conversations](results-and-export.md) instead.
-
 ![Live dashboard](../../img/teachers/live/01-dashboard.webp)
 
 | # | Control | What it shows or does |
@@ -69,25 +65,37 @@ If **Watch live** or **Share link** shows "Failed to generate spectate link", th
 | 3 | **Watch live** | Opens the spectator view of the selected session in a new tab. |
 | 4 | **Share link** | Shows a spectate link valid for one hour, with **Copy to clipboard**. Give it to a colleague or show it on the projector. |
 
-The detail panel shows the last message, the start and end times, the duration, the message count and the LEIA, which opens the LEIA preview drawer when clicked. When the supervisor raises a flag while you watch, a **Supervisor flags** block appears under it with the category, the severity, the note of the supervisor and the quoted message. See [The supervisor](../designer/supervisor.md). **Refresh** reloads the list, and the search box filters by email.
+The detail panel shows the last message, the start and end times, the duration, the message count and the LEIA, which opens the LEIA preview drawer when clicked. When the supervisor has raised flags, a **Supervisor flags** block appears under it with the category, the severity, the note of the supervisor and the quoted message, and new flags are added while you watch. See [The supervisor](../designer/supervisor.md). **Refresh** reloads the list, and the search box filters by email.
 
-:::note Flags raised before you opened the dashboard
-In the development version the dashboard only shows the flags it receives while it is open. The flags of a session are always listed in the Conversations page. See [Results, grading and export](results-and-export.md#a-session-in-detail).
-:::
+In an activity with several stages each student still has one row. It carries a badge such as **Stage 2/3** for the stage in progress, and the detail panel has one chip per stage the student has started, **Stage 1**, **Stage 2**, to switch between them. A student counts as active while one of their stages is open.
 
 The dashboard receives new messages, session ends and supervisor flags live, through a websocket. If the connection drops, a red message says "WebSocket connection error" and **Refresh** brings the list up to date.
 
 ## The spectator view
 
-The spectator page opens in a new tab. Its header reads **Spectator Mode** and shows whether the session is **Active** or **Finished**, the mode of the LEIA, the elapsed time, the number of messages and a **Copy Link** button that copies the address of the view. Below it, the transcript updates as messages arrive, and the footer reminds the viewer that the page is read only.
+The spectator page opens in a new tab. Its header reads **Spectator Mode** and shows whether the session is **Active** or **Finished**, the mode of the LEIA, the stage, such as **Stage 1/2**, the elapsed time, the number of messages and a **Copy Link** button that copies the address of the view. Below it, the transcript updates as messages arrive, and the footer reminds the viewer that the page is read only.
 
-:::caution Not working on the development version
-On the development version **Watch live** and **Share link** fail silently, because the server refuses to create the spectate token. The dashboard itself works. Production is not affected.
-:::
+Under the transcript the view adds what the student produced:
+
+- **Submitted Solution**, once the student has sent one.
+- **Evaluation**, once the stage is finished, and only when **Show solution & evaluation** is on for that LEIA. The link students keep shows them nothing they could not already see.
+
+### Activities with several stages
+
+When the activity has more than one stage, a bar under the header lists them.
+
+| Item | Meaning |
+|---|---|
+| **Stage 1**, with a tick | A stage the student has finished. Click it to read that conversation. |
+| **Stage 2**, with **Live** | The stage the student is in now. |
+| A greyed stage | Not started yet. |
+| **Go to live** | Appears with "Viewing previous stage · Student is live in Stage 2" while you read an earlier stage. It returns to the stage in progress. |
+
+While you are on the stage in progress, the view follows the student to the next stage by itself. While you read an earlier stage it stays there.
 
 The view works with the token in its address, so the link can be opened on any device. After one hour the link expires with "Spectate token is required" or "Failed to load session", and a new one must be created from the dashboard.
 
-Students who finish a session with a submitted solution also receive a spectate link to their own conversation, valid for one year. See [What students see](students.md#after-submitting).
+Students who finish the last stage of an activity also receive a link to this view of their own conversation, valid for one year, whether they submitted a solution or not. See [What students see](students.md#after-submitting).
 
 ## Ideas for the classroom
 

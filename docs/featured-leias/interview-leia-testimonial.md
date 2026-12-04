@@ -29,14 +29,14 @@ authors:
 - **Text demo**: [talk to Eva in writing](https://workbench.leia.ovh/?code=RMW20XI4X7GGWUVXN&email=_test_demo).
 - **Voice demo**: [talk to Eva aloud](https://workbench.leia.ovh/?code=RMW20YDDV6DLUVV29&email=_test_demo). Needs a microphone.
 
-Press **Start session**, then **Continue Task**. Suggested first message: "Hi Eva, nice to meet you. I'm ready to tell you about my experience with LEIA."
+Press **Start session**, then **Start Stage 1**. Suggested first message: "Hi Eva, nice to meet you. I'm ready to tell you about my experience with LEIA."
 :::
 
 ## What the student does
 
 The person answers an interview about their experience with LEIA, as honestly and concretely as they can: the course or context where they used it, what they liked most, what they would change, what the tool could become, and real examples or situations. Eva asks follow-up questions whenever an answer stays general.
 
-When the interview is over, the person presses **Go to Editor**, writes a short summary of their feedback and presses **Send Solution**. The language model checks that the four areas were covered and rewards concrete, relevant and reflective answers.
+When the interview is over, the person presses **Continue to solution**, writes a short summary of their feedback and presses **Send solution**. The language model checks that the four areas were covered and rewards concrete, relevant and reflective answers.
 
 ## How the LEIA behaves
 

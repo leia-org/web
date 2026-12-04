@@ -27,7 +27,7 @@ authors:
 The owner of the replication and administrators. People who received a **share link** can change the switches and regenerate the code but not rename the replication, change its language or manage sharing.
 :::
 
-A replication has three sections of settings that apply to every LEIA in it. **General** holds the links, the code and the switches that decide when and how students can join. **Settings** holds the external form. **Data Usage** holds the consent options, which do not work at the moment. The per-LEIA settings, such as the model and the automatic evaluation, are on the [LEIA settings page](leia-settings.md).
+A replication has three sections of settings that apply to every LEIA in it. **General** holds the links, the code and the switches that decide when and how students can join. **Settings** holds the external form. **Data Usage** holds the consent options. The per-LEIA settings, such as the model and the automatic evaluation, are on the [LEIA settings page](leia-settings.md).
 
 ## General
 
@@ -44,7 +44,7 @@ Students can join as soon as **Active** is on.
 1. Click the **Demo / test link** (2) to copy it.
 2. Open it in a new private browser window.
 
-Each visit creates a fresh student with a `demo…@test.com` address. That session appears in **Conversations** and in the CSV like a student's, so leave it out of your grading. To try a LEIA without leaving a trace in the results, use [Test session](leia-settings.md#try-the-leia-as-a-student) instead.
+Each visit creates a fresh student with a `demo…@test.com` address. That session appears in **Conversations** and in the CSV like a student's, so leave it out of your grading. To try the activity without leaving a trace in the results, use [Test activity](leia-settings.md#try-the-activity-as-a-student) instead.
 
 ### Let a colleague manage the replication
 
@@ -70,7 +70,7 @@ To cancel the access, press **Regenerate** next to the chip. The previous link s
 | # | Control | What it does |
 |---|---|---|
 | 1 | **Student link** | The address to give students. It opens the Workbench with the code already filled in. Click to copy. |
-| 2 | **Demo / test link** | The same address with a throwaway identity. Each visit creates a fresh student whose email is `demo`, sixteen random letters and `@test.com`, so you can start over as often as you like. These sessions are ordinary sessions: they appear in **Conversations**, in the counters and in the CSV, and you recognise them by the `@test.com` address. Use it to demonstrate the activity in class. To try a LEIA without leaving a trace in the results, use **Test session** on the [LEIA page](leia-settings.md#the-leia-page) instead. |
+| 2 | **Demo / test link** | The same address with a throwaway identity. Each visit creates a fresh student whose email is `demo`, sixteen random letters and `@test.com`, so you can start over as often as you like. These sessions are ordinary sessions: they appear in **Conversations**, in the counters and in the CSV, and you recognise them by the `@test.com` address. Use it to demonstrate the activity in class. To try the activity without leaving a trace in the results, use **Test activity** on the [LEIAs page](leia-settings.md#try-the-activity-as-a-student) instead. |
 | 3 | **Shared access** | When on, anyone with the share link can manage this replication without an account. A **Share token** chip appears with **Copy share link** and **Regenerate**. Regenerating invalidates the previous link. |
 | 4 | **Rename** | Changes the name of the replication in your list. Names are unique. |
 | 5 | **Code** | The code students type. Click to copy. |
@@ -102,10 +102,10 @@ A student who finished starts a fresh session.
 
 | # | Control | What it does |
 |---|---|---|
-| 1 | **Language** | The language of the conversation, the evaluation and the feedback. Free text, for example `Spanish` or `es`. The edit button is labelled **Rename**. The LEIA may still switch language if a student clearly writes in another one. |
+| 1 | **Language** | The language of the conversation, the evaluation and the feedback. Free text, for example `Spanish` or `es`. Change it with **Edit**. The LEIA may still switch language if a student clearly writes in another one. |
 | 2 | **Active** | Whether students can join. A new replication starts inactive. Activation checks that every LEIA has a model and a key, and refuses with a list of the LEIAs to fix otherwise. Turning it off stops new joins but does not interrupt sessions in progress. |
-| 3 | **Repeatable** | Whether a student who finished may start again with the same email. When off, a finished student gets "Session Already Completed". An unfinished session is always resumed, repeatable or not. |
-| 4 | **Duration** | The time limit per session. **No time limit** by default. |
+| 3 | **Repeatable** | Whether a student who finished may start again with the same email. When off, a finished student who joins again is stopped at the login form with "User has already finished this replication. Replication is not repeatable." An unfinished session is always resumed, repeatable or not. |
+| 4 | **Duration** | The time limit for each stage of the activity. The countdown starts again in every stage. **No time limit** by default. |
 | 5 | **Change** | Opens the dialog below. The button reads **Add timer** while there is no limit, and **Remove** next to it clears the limit. |
 
 ### Set a time limit
@@ -127,7 +127,7 @@ A student who finished starts a fresh session.
 | 4 | **Save** | Applies the limit. It needs a total above zero. |
 
 :::caution The timer lives in the student's browser
-The countdown is shown and enforced by the student's browser. The server does not close sessions on its own, so a student who reloads at the right moment or disables the timer may continue. Use the **Started** and **Finished** times of the results to check, and treat the limit as guidance rather than as a hard wall. When the time runs out while the student is in the solution editor, the session closes without submitting.
+The countdown is shown and enforced by the student's browser. The server does not close sessions on its own, so a student who reloads at the right moment or disables the timer may continue. Use the **Started** and **Finished** times of the results to check, and treat the limit as guidance rather than as a hard wall. When the time runs out in the chat the stage ends, and when it runs out in the solution editor what the student has written is submitted as it is.
 :::
 
 ### Activation errors
@@ -151,20 +151,18 @@ If the switch still refuses to turn on, ask in [LEIA Community on Telegram](http
 3. Type the address, starting with `http` or `https`.
 4. Press **Save**.
 
-**External form URL** (1) shows the link and students get an **Open Form** button when they finish. To clear it, press **Delete** (2).
+**External form URL** (1) shows the link and students get an **Open feedback form** button when they finish the last stage. To clear it, press **Delete** (2).
 
 ![External form](../../img/teachers/replication-settings/05-settings-form.webp)
 
 | # | Control | What it does |
 |---|---|---|
-| 1 | **External form URL** | An optional link, for example a questionnaire, that students get as an **Open Form** button when they finish. Only addresses starting with `http` or `https` are offered to students. |
+| 1 | **External form URL** | An optional link, for example a questionnaire, that students get as an **Open feedback form** button when they finish the last stage. Only addresses starting with `http` or `https` are offered to students. |
 | 2 | **Change** and **Delete** | Set or clear the link. |
 
 ## Data Usage
 
-:::caution Not working at the moment
-The **Data Usage** section is in the Workbench interface, but the server has no support for it. **Save** always fails with "Error updating data usage settings", nothing is stored, students never see a consent dialog and no conversation is removed. Collect consent outside LEIA. The steps and the table below describe what the section is meant to do.
-:::
+The **Data Usage** section asks every student for consent before the activity and can delete the conversations of those who decline.
 
 1. Choose **Data Usage** in the sub-menu.
 2. Enable **Data Usage Consent Acceptance** (1).
@@ -176,10 +174,16 @@ The **Data Usage** section is in the Workbench interface, but the server has no 
 
 | # | Control | What it does |
 |---|---|---|
-| 1 | **Data Usage Consent Acceptance** | Meant to make every student accept or decline before the first message, and to show the choice in the results. |
+| 1 | **Data Usage Consent Acceptance** | Makes every student choose **Yes, I consent** or **No, I do not consent** before the first stage. The choice is asked once per activity and shown in the **Data Usage** view of the session in the results. Students who decline can still do the activity. |
 | 2 | **Consent message** | The text of the dialog. A default text about educational and research purposes is provided, replace it with the wording your institution requires. |
-| 3 | **Conversation automated removal** | Meant to delete the conversation of a student who **declined** after the session ends, keeping only the metadata of the session. Available only while consent is enabled. |
-| 4 | **Save** | Meant to write the three settings together. Disabled while consent is on and the message is empty. |
+| 3 | **Conversation automated removal** | Deletes the conversation of a student who **declined**, about five minutes after they finish the whole activity. The messages, the supervisor flags and the traces kept by the platform's monitoring service are removed; the session itself stays, with its times and its score. Available only while consent is enabled. |
+| 4 | **Save** | Writes the three settings together. Disabled while consent is on and the message is empty. |
+
+The settings apply to the students who join after you save. Three things to know before you rely on them:
+
+- The sessions of students who declined are left out of the CSV file, whether automated removal is on or not. They stay listed in **Conversations**, without messages once the removal has run.
+- Sessions started with **Test activity** are never asked for consent.
+- With automated removal off, a student who declines keeps their conversation in **Conversations**. Decide with your institution whether that is acceptable.
 
 ## A checklist for a class session
 

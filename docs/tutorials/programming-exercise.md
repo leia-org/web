@@ -41,13 +41,13 @@ A LEIA with the **Editor** widget becomes a programming tutor. The student write
 
    > Create a Python programming exercise for first-year students. The persona is Ada Okafor, a patient programming tutor who never gives the full solution but asks guiding questions. The student must implement a function fizzbuzz(n) that returns the string Fizz for multiples of 3, Buzz for multiples of 5, FizzBuzz for multiples of both and the number itself as a string otherwise. The student writes the code in the editor and asks Ada to check it. The solution format is plain text.
 
-3. Wait for the assistant. It writes the three components and usually adds the **Editor** widget by itself, with a set of tests.
+3. Wait for the **Proposed draft changes** card and press **Apply changes**. The assistant proposes the three components and usually adds the **Editor** widget by itself, with a set of tests.
 
 ### Check the widget
 
 Look at the **Activity setup** panel. If no widget appears, press **Add widget** (1).
 
-1. Check that **Language** (4) is **Python**. The assistant sometimes leaves JavaScript selected.
+1. Check that **Language** (4) is **Python**. The assistant sometimes leaves JavaScript selected. The field is a search box: type the first letters and pick the language.
 2. Check that **Function name** (5) is `fizzbuzz`.
 3. Read **Problem description** (6), which is what the student sees above the editor.
 4. Set **Starter code** (7), the content of the editor when the student arrives. A function signature with `pass` is a good start.
@@ -106,7 +106,7 @@ See [LEIA settings in a replication](../teachers/workbench/leia-settings.md).
 
 ![Editor widget as seen by the student](../img/teachers/students/06-widgets.webp)
 
-The editor sits next to the chat. There is no run button. Students ask Ada to check their code, Ada runs the tests and the results appear under the editor. The **Send Solution** button at the top sends the editor content when they are done.
+The editor sits next to the chat. There is no run button. Students ask Ada to check their code, Ada runs the tests and the results appear under the editor. When they are done, **Continue to solution** at the top opens the solution editor with their code in it, and **Send solution** submits it.
 
 ## Tips
 

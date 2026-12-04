@@ -75,7 +75,7 @@ Move the mouse over a row to reveal its buttons.
 1. Move the mouse over the row.
 2. Press **Test LEIA** (6).
 
-The chat opens with your default key and its model. See [Test a LEIA](test-leia.md).
+The chat opens with your default key and its model. See [Test a LEIA](test-leia.md). **Test LEIA** and **Test settings** are disabled, with a tooltip that says why, for a LEIA that uses the output of a previous stage. Such a LEIA can only be tried in the Workbench. See [Use the output of an earlier stage](activities.md#use-the-output-of-an-earlier-stage).
 
 ### Start a new LEIA from this one
 
@@ -144,14 +144,14 @@ When the LEIA has a code editor widget the popover adds the note "This activity 
 
 1. Move the mouse over the row.
 2. Press **View** (5 in the row buttons above).
-3. Switch between the tabs (1) to read the **Problem**, the **Persona** and the **Infographics**.
+3. Switch between the tabs (1) to read the **Problem**, the **Persona**, the **Rubric** when the LEIA has one, and the **Infographics**.
 4. Close the dialog when you finish.
 
 ![View LEIA content dialog](../../img/teachers/library/03-view-modal.webp)
 
 | # | Control | What it does |
 |---|---|---|
-| 1 | Tabs | **Problem** shows the description, the details, the solution, the initial solution, the evaluation prompt and the process. **Persona** shows the character sheet. **Infographics** shows the two generated images. Administrators also see a **Behaviour** tab. |
+| 1 | Tabs | **Problem** shows the description, the details, the solution, the initial solution, the evaluation prompt and the process. **Persona** shows the character sheet. **Infographics** shows the two generated images. A **Rubric** tab appears when the LEIA has an [evaluation rubric](rubrics.md). Administrators and advanced users also see a **Behaviour** tab, which lists under **Conversation Dynamics** the dynamics the behaviour has turned on, such as **LEIA Speaks First** with its first message or **Stopping Condition** with its condition. |
 | 2 | **Regenerate all** | Creates new avatar and infographic images with a Gemini key. The arrow next to it lets you choose which images to regenerate. |
 | 3 | Content | Everything is read only. To change something, use **Design from this** and save a new LEIA. |
 

@@ -109,7 +109,7 @@ The replications list opens. An instructor account stays on the page with the me
 | 5 | **Profile** | Your email, your role and the password change form. |
 | 6 | **API keys** | Language model keys. See [API keys and models](api-keys.md). |
 | 7 | **Logout** | Ends the session. |
-| 8 | **Account menu** | The avatar at the top right. It repeats **Profile** and **Logout** and, for administrators, adds **Manage labels**. |
+| 8 | **Account menu** | The avatar at the top right. It shows your email and your role, repeats **Profile** and **Logout** and adds **Manage labels**. |
 
 ![Account menu](../img/teachers/accounts/05-account-menu.webp)
 

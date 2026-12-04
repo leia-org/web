@@ -73,14 +73,14 @@ If you came from a link such as **Replicate** in the Designer, you are sent to t
 Administrators see every replication with the email of its owner. Advanced users see only their own, under the title **My replications**. The list panel can be widened by dragging its edge.
 
 :::caution The list loads ten replications at a time
-The list is sorted by last update and loads ten more replications each time you scroll to its bottom. The search box only filters the replications already loaded, so an old replication may not appear until you have scrolled far enough. On a tall window where ten replications fit without scrolling, the development version never loads the next ten. Make the window shorter, or open the replication from the **Replicate** button of its activity in the Designer.
+The list is sorted by last update and loads ten more replications each time you scroll to its bottom. The search box only filters the replications already loaded, so an old replication may not appear until you have scrolled far enough.
 :::
 
 **New Replication** at the top right goes to the experiments list.
 
 ## Experiments
 
-Experiments are the activities of the Designer: your own, published or not, and every activity other users have published. The Workbench does not edit them, it copies them into replications.
+Experiments are the activities of the Designer: your own, published or not, and every activity other users have published. The sidebar entry reads **Experiments** and the page it opens is titled **Activities**. The Workbench does not edit them, it copies them into replications.
 
 ![Experiments list](../../img/teachers/workbench/03-experiments.webp)
 
@@ -88,7 +88,7 @@ Experiments are the activities of the Designer: your own, published or not, and 
 |---|---|---|
 | 1 | An experiment | The name, the number of LEIAs and the modes they use. A green dot means published. |
 | 2 | Detail panel | Owner, number of LEIAs, modes and dates. |
-| 3 | **Create Replication from this Experiment** | Opens the preview to confirm. |
+| 3 | **Create Replication from this Experiment** | Opens the preview to confirm. It is disabled, with the reason in red under it, when the activity is not ready to be replicated. |
 
 The filters offer **My activities only**, **Published** or **Unpublished** and the modes found in the list. The unpublished ones are your own, and you can replicate them too.
 
@@ -116,6 +116,8 @@ This video creates a replication of an activity with two LEIAs, gives each LEIA 
 6. Press **Create** (2 in the naming dialog below).
 
 The workspace of the new replication opens. **Replicate** in the Designer takes you straight to step 4.
+
+When the stages of the activity are not complete, the preview shows "Cannot replicate this activity" followed by the reason, for example "Stage 2 requires at least one LEIA", and **Create Replication** stays disabled. Correct the activity in the Designer and come back. The reasons are listed in [Replicate an activity](../designer/activities.md#replicate-an-activity).
 
 ![Experiment preview and Create Replication dialog](../../img/teachers/workbench/04-create-replication.webp)
 
@@ -146,9 +148,9 @@ Each replication has a sub-menu on the left.
 | Section | What you find there | Page |
 |---|---|---|
 | **General** | The student link, the code, the name, the language, the **Active** and **Repeatable** switches and the time limit | [Replication settings](replication-settings.md) |
-| **LEIAs** | One entry per LEIA with the solution and evaluation switches, the infographic options and the model, key and voice | [LEIA settings in a replication](leia-settings.md) |
+| **LEIAs** | One entry per LEIA, grouped by stage, with the solution and evaluation settings, the previous stage buttons, the infographic options and the model, key and voice | [LEIA settings in a replication](leia-settings.md) |
 | **Settings** | The external form shown after the activity | [Replication settings](replication-settings.md#settings) |
-| **Data Usage** | Consent and automatic removal of conversations, which do not work at the moment | [Replication settings](replication-settings.md#data-usage) |
+| **Data Usage** | Consent and automatic removal of conversations | [Replication settings](replication-settings.md#data-usage) |
 | **Conversations** | Transcripts, submissions, evaluations, scores and the CSV export | [Results, grading and export](results-and-export.md) |
 | **Live** | Sessions in progress, supervisor flags and spectate links | [Live dashboard and spectating](live-and-spectate.md) |
 
@@ -158,6 +160,6 @@ Each replication has a sub-menu on the left.
 2. **Ask for student solution** and **Automatic evaluation** are set the way you want for each LEIA.
 3. The **Language** is the language of your class.
 4. The **Duration** is set, or deliberately left without limit.
-5. You tried the activity with **Test session**, or with the **Demo / test link** if a `demo…@test.com` row in the results does not bother you.
+5. You tried the activity with **Test activity**, or with the **Demo / test link** if a `demo…@test.com` row in the results does not bother you.
 6. **Active** is on.
 7. You copied the **Student link** or the code into your course page.

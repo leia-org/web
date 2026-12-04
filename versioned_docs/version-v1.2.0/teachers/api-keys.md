@@ -63,7 +63,7 @@ This video opens the page, reads the two system keys of a demo account and fills
 ### Mark a key as default
 
 1. Press the star (4) of the key.
-2. A confirmation appears in Spanish, "¿Desea marcar esta clave como predeterminada?". Press **Marcar como predeterminada**.
+2. In the dialog **Set this key as default?**, press **Set as default**. The **API Keys** page of the Workbench still shows this dialog in Spanish, "¿Desea marcar esta clave como predeterminada?", with the button **Marcar como predeterminada**.
 
 That key is preselected from now on, and the previous default key is unmarked.
 

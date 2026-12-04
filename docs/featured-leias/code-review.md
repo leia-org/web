@@ -29,14 +29,14 @@ authors:
 - **Text demo**: [be interviewed by Sara](https://workbench.leia.ovh/?code=RMW20UQT6BBOI08KG&email=_test_demo). Paste some JavaScript code you know well into the editor before you greet her.
 - **Voice demo**: [defend your code aloud](https://workbench.leia.ovh/?code=RMW20VWY11YESPIRT&email=_test_demo). Needs a microphone. The editor stays next to Sara's avatar, so you paste the code and answer by speaking, the way an oral exam works.
 
-Press **Start session**, then **Continue Task**. Suggested first message once the code is in the editor: "Hi Sara, I've pasted my JavaScript code in the editor. I'm ready to start the interview."
+Press **Start session**, then **Start Stage 1**. Suggested first message once the code is in the editor: "Hi Sara, I've pasted my JavaScript code in the editor. I'm ready to start the interview."
 :::
 
 ## What the student does
 
 The student brings their own code. There is no fixed exercise and no tests to run: the editor is a plain text area for the program under discussion. Sara starts with general questions about the purpose of the program and its flow, then moves to its structures, functions, data, edge cases and possible bugs. She asks the student to predict the output for concrete inputs, to reason about small hypothetical changes and to explain technical terms in their own words.
 
-An interview usually takes between ten and twenty questions. The student presses **Send Solution** when it is over; the code in the editor is submitted and the conversation is evaluated against the interview rules.
+An interview usually takes between ten and twenty questions. The student presses **Continue to solution** and then **Send solution** when it is over; the code in the editor is submitted and the conversation is evaluated against the interview rules.
 
 ## How the LEIA behaves
 

@@ -36,7 +36,7 @@ A guessing game is the simplest LEIA and a good first activity for a class that 
 
    > Create a conversational game where the student has to guess a secret word by asking questions that can only be answered with yes or no. The persona is Nico Ferreira, a 24-year-old sound engineer who loves riddles. The secret word is lighthouse. Nico must never say the word until the student guesses it.
 
-3. Wait for the assistant to write the three components and check the result in the preview.
+3. Wait for the **Proposed draft changes** card, press **Apply changes** and check the result in the preview.
 4. Click the **Problem** card.
 5. Check that **Details** holds the secret word and the rules. Students never see this field.
 6. Check that **Solution** states what counts as winning, for example "the student says lighthouse".

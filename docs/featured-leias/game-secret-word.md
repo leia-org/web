@@ -27,10 +27,10 @@ authors:
 - **Text demo**: [play with Timmy in writing](https://workbench.leia.ovh/?code=RMW20H00NP1G9OO5G&email=_test_demo).
 - **Voice demo**: [play with Timmy aloud](https://workbench.leia.ovh/?code=RMW20I71S0Q8DGIR8&email=_test_demo). Needs a microphone.
 
-Press **Start session**, then **Continue Task**. Suggested first message: "Hi Timmy, let's play! Is the secret word a living thing?"
+Press **Start session**, then **Start Stage 1**. Suggested first message: "Hi Timmy, let's play! Is the secret word a living thing?"
 :::
 
-This video plays the game from the Designer with **Test LEIA** instead of the demo link, so it ends in the **Solution Editor** of the test chat rather than with **Send Solution** (just over a minute, no sound, the waits for the AI are sped up).
+This video plays the game from the Designer with **Test LEIA** instead of the demo link, so it ends in the **Solution Editor** of the test chat rather than with **Send solution** (just over a minute, no sound, the waits for the AI are sped up).
 
 <video
   controls
@@ -46,7 +46,7 @@ This video plays the game from the Designer with **Test LEIA** instead of the de
 
 ## What the student does
 
-The student asks closed questions and narrows the word down from Timmy's answers. When they think they know it, they say it in the chat. To close the activity they press **Go to Editor**, type the word and press **Send Solution**.
+The student asks closed questions and narrows the word down from Timmy's answers. When they think they know it, they say it in the chat. To close the activity they press **Continue to solution**, type the word and press **Send solution**.
 
 The secret word is fixed in the problem, and the name of the LEIA in the library gives it away, so this LEIA is a demo rather than a classroom activity. For a class, make your own variant with a word of your choice.
 
@@ -80,6 +80,6 @@ The secret word is fixed in the problem, and the name of the LEIA in the library
 
 1. Open the [LEIA library](../teachers/designer/index.md), set **Label** to **featured** and find `game-secretWord-pizza`.
 2. Press **Design from this**, keep the behaviour `game-conversational`, and write a new problem with your own secret word and rules. The tutorial [Your own LEIA from a featured one](../tutorials/create-from-featured.md) shows the steps; to build a game from scratch with the AI assistant, follow the [conversational game tutorial](../tutorials/conversational-game.md).
-3. In the Workbench, turn off **Ask for student solution** in the [LEIA settings](../teachers/workbench/leia-settings.md) if you prefer the game to end with **Finish Session**.
+3. In the Workbench, turn off **Ask for student solution** in the [LEIA settings](../teachers/workbench/leia-settings.md) if you prefer the game to end with **Finish Stage 1**.
 
 Games like this one are also a gentle way to introduce students to the Workbench before a graded activity.

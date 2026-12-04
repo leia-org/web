@@ -27,7 +27,7 @@ authors:
 The owner of the replication, administrators and anyone with its share link. Editing a score is reserved to administrators in the current interface.
 :::
 
-The **Conversations** section of a replication is where you read what happened, check the automatic evaluation, change a score and download everything. Sessions started with **Test session** are not listed and are not exported. Sessions started with the **Demo / test link** are listed and exported like any student session, under a `demo…@test.com` address, so skip those rows if you demonstrated the activity that way.
+The **Conversations** section of a replication is where you read what happened, check the automatic evaluation, change a score and download everything. Sessions started with **Test activity** are not listed and are not exported. Sessions started with the **Demo / test link** are listed and exported like any student session, under a `demo…@test.com` address, so skip those rows if you demonstrated the activity that way.
 
 This video opens the conversations of a replication, reads one session with its evaluation, supervisor flags and submitted diagram, and downloads the CSV (just over a minute, no sound). It uses the replication `docs-demo-library-booking-supervised` and two demo student sessions, all made for this documentation.
 
@@ -56,9 +56,9 @@ This video opens the conversations of a replication, reads one session with its 
 
 | # | Control | What it shows or does |
 |---|---|---|
-| 1 | Counters | **Total sessions**, **Completed** and **Avg score**, the average of the sessions that have a score. |
+| 1 | Counters | **Total sessions**, **Completed** and **Avg score**, the average of the sessions that have a score. A student who goes through several stages counts once, and as completed only after the last stage. |
 | 2 | **Search by email** | Filters the list by the student identifier. |
-| 3 | A session | A green dot for finished sessions and an amber one for sessions in progress, the email or **Anonymous**, the number of messages, the score and the start time. |
+| 3 | A session | A green dot for finished sessions and an amber one for sessions in progress, the email or **Anonymous**, the number of messages, the score and the start time. In an activity with several stages the row is the whole activity of that student and shows the stage reached, for example **Stage 2/3 · In progress**. |
 | 4 | **Download CSV** | Downloads every session of the replication as one file named after the replication. See [The CSV file](#the-csv-file). |
 
 **Live** in the header jumps to the live dashboard.
@@ -70,6 +70,8 @@ This video opens the conversations of a replication, reads one session with its 
 3. Read the **Evaluation** (2), when there is one.
 4. Scroll down to **Supervisor flags** and **Submitted result**, when they have content.
 5. Press **Configuration** or **Data Usage** to switch the detail view, and **Conversation** to come back.
+
+In an activity with several stages, the detail has one chip per stage, **Stage 1 · name of the LEIA**, **Stage 2 · name of the LEIA**. Click a chip to read the transcript, the evaluation, the flags and the submission of that stage. Each stage has its own score.
 
 ![Session detail](../../img/teachers/results/02-session-detail.webp)
 
@@ -94,15 +96,15 @@ Three buttons switch the detail view.
 |---|---|
 | **Conversation** | The transcript, the evaluation, the flags and the submission described above. |
 | **Configuration** | A snapshot of how the replication and the LEIA were configured when the session ran. Name, duration, repeatable, form, mode, the solution switches, the solution format, the provider, the model and the audio settings. Useful when you change settings between groups. |
-| **Data Usage** | Meant to show whether consent was required and what the student answered. Consent does not work at the moment, so the view reads "No data usage configuration was stored for this conversation". See [Data Usage](replication-settings.md#data-usage). |
+| **Data Usage** | Whether consent was required and what the student answered. For a session that ran without consent enabled the view reads "No data usage configuration was stored for this conversation". See [Data Usage](replication-settings.md#data-usage). |
 
 ![Configuration view](../../img/teachers/results/03-session-config.webp)
 
 | # | Control | What it shows |
 |---|---|---|
 | 1 | **Conversation** | Switches back to the transcript. |
-| 2 | **Configuration** | Switches to the snapshot view. In the development version the snapshot is not stored yet and the view reads "No replication configuration was stored for this conversation". |
-| 3 | **Data Usage** | Switches to the consent view, empty at the moment. |
+| 2 | **Configuration** | Switches to the snapshot view. The snapshot is not stored yet, so the view reads "No replication configuration was stored for this conversation". |
+| 3 | **Data Usage** | Switches to the consent view. |
 
 ## Scores
 
@@ -126,20 +128,28 @@ Automatic scores use 0 to 10, manual scores accept 0 to 100. Decide one scale fo
 1. Press **Download CSV** (4 in the conversations page above).
 2. Save the file, which is named after the replication.
 
-**Download CSV** produces one row per message, so a session with twenty messages occupies twenty rows that share the session columns.
+**Download CSV** produces one row per message, so a session with twenty messages occupies twenty rows that share the session columns. Each stage of a student is a session of its own, and the rows of one student are kept together, stage after stage.
 
 | Column | Content |
 |---|---|
-| Session ID | The identifier of the session. Use it to group rows. |
+| Session ID | The identifier of the session, that is, of one stage of one student. Use it to group rows. |
+| Run ID | The identifier of the whole activity of one student. The sessions of the same student in different stages share it. |
+| Stage | The stage and the number of stages, for example `1/2`. |
+| LEIA | The name of the LEIA the student talked to. |
 | User | The email the student typed, or **Anonymous**. |
 | Started At, Finished At | Timestamps of the session. |
 | Message | The text of the message. |
-| Is LEIA | `true` for messages written by the LEIA, `false` for the student. |
+| Is LEIA | `TRUE` for messages written by the LEIA, `FALSE` for the student. |
+| Sender | Who wrote the message: the name of the character, or `Participant` for the student. In a MultiLEIA conversation it tells the characters apart. |
 | Timestamp | When the message was sent. |
+| Evaluation Mode | How the session was graded, classic or rubric. |
 | Score | The score of the session, repeated on every row. |
 | Evaluation | The evaluation text, repeated on every row. |
+| Submitted Solution | What the student sent, repeated on every row. |
 
-The submitted solution, the supervisor flags and the configuration snapshot are not in the file. Read them in the detail panel. The production version of the Workbench adds columns with the replication configuration and the consent status.
+When a LEIA is graded with a [rubric](../designer/rubrics.md), more columns follow with the result of the rubric.
+
+The supervisor flags and the configuration snapshot are not in the file. Read them in the detail panel. The sessions of students who declined the [data usage consent](replication-settings.md#data-usage) are left out of the file.
 
 ### Analyse the file in a spreadsheet
 

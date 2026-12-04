@@ -49,7 +49,7 @@ This video adds the editor to a new LEIA, configures its problem, tests and tool
 2. Press **Add widget** (1).
 3. Leave **Widget** (2) on **Editor**.
 4. Choose the **Slot** (3) where the panel goes.
-5. Choose the **Language** (4).
+5. Choose the **Language** (4). Type the first letters to search the list.
 6. Type the **Function name** (5), unless the language is plain text.
 7. Write the **Problem description** (6).
 8. Write the **Starter code** (7).
@@ -63,7 +63,7 @@ The **Problem** card of the preview counts the new widget.
 | 1 | **Add widget** | Adds a widget. |
 | 2 | **Widget** | The kind of widget. Only **Editor** is offered for now. |
 | 3 | **Slot** | Where the panel goes on the student's screen. **Left**, **Right** or **Main (center)**. The chat takes the other half. |
-| 4 | **Language** | **JavaScript**, **Python** or **Plain text**. The student cannot change it. Plain text has no tests and no execution. |
+| 4 | **Language** | A search box with fifty languages, among them JavaScript, TypeScript, Python, Java, Rust, C, C++, C#, PHP, Go, Kotlin, Swift, Ruby, R and SQL, plus **Plain text**. The student cannot change it. Only **JavaScript** and **Python** have tests that run. The other languages give syntax colours and a starter template, and LEIA can still read and edit the code. |
 | 5 | **Function name** | The function the tests call, for example `fizzbuzz`. Hidden for plain text. |
 | 6 | **Problem description** | The statement shown above the editor. For plain text it is called **Statement / instructions**. |
 | 7 | **Starter code** | The content preloaded in the editor. For plain text it is called **Starter text**. |
@@ -77,6 +77,8 @@ The **Problem** card of the preview counts the new widget.
 2. Press **Remove widget** (8 in the screenshot above).
 
 ## Tests and tools
+
+The **Tests** block is shown only when the language is JavaScript or Python.
 
 1. Press **Add test** (2) once per test.
 2. Fill in each test (1) with its name, its **args** and its **expected** result.
@@ -95,7 +97,7 @@ The test strip under the editor shows the results. **Reset to default** (3) rest
 | 3 | **Reset to default** | Restores the example problem, a `twoSum` function with three tests. |
 | 4 | **Read code** | Lets LEIA read the current content of the editor. |
 | 5 | **Apply edits** | Lets LEIA change the student's code with search and replace operations. LEIA uses it to add comments or fix a line. |
-| 6 | **Run tests** | Lets LEIA run the test suite against the student's code and read the results. |
+| 6 | **Run tests** | Lets LEIA run the test suite against the student's code and read the results. It has nothing to run in a language without tests. |
 | 7 | **When should LEIA use this tool in this activity?** | Optional guidance per tool. For example "Only run the tests when the student asks you to check the code". |
 
 Each tool has a switch. A tool that is off cannot be used by LEIA at all.
@@ -113,7 +115,7 @@ Because LEIA writes its hints as comments inside the editor, the submitted code 
 | Context | Behaviour |
 |---|---|
 | Designer test chat | The widget panel appears on the right half of the chat screen. |
-| Workbench, text mode | Same layout for the student. The **Send Solution** button sends the editor content as the solution. |
+| Workbench, text mode | Same layout for the student. **Continue to solution** opens the solution editor with the code of the widget in it, and **Send solution** submits it. |
 | Workbench, Luke voice mode | The widget stays available while the student talks. |
 | Workbench, legacy OpenAI Realtime voice | Not supported. |
 | MultiLEIA activities | The shared problem's widgets are used by every LEIA of the activity. |

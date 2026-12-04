@@ -203,10 +203,11 @@ The **Behaviour** card shows the new values.
 | # | Field | What it does |
 |---|---|---|
 | 1 | **Behaviour name** | The identifier of the behaviour. |
-| 2 | **Description** | The instructions. Write them to the character. Say how to answer, what to hold back, when to give hints, how long answers should be. Placeholders let one behaviour serve many personas and problems. |
+| 2 | **Description** | The instructions. Write them to the character. Say how to answer, what to hold back, when to give hints, how long answers should be. Placeholders let one behaviour serve many personas and problems. Type `{{` to pick one from a list. |
 | 3 | **Role** | A short label of the role the character plays, for example `Interviewee (library manager)`. |
 | 4 | **Tooltip** | The first thing students see in the chat under "Try typing". A good opening line lowers the barrier to the first message. |
 | 5 | **Process** | Informative here. The problem decides the final process. |
+| | **Conversation Dynamics** | Two optional switches under **Process**, added after this screenshot was taken. **LEIA Speaks First** makes the character open the conversation with the message you write under "What should LEIA say first?". **Stopping condition** lets the character end the conversation when what you write under "When should LEIA end the conversation?" happens, and until then the student cannot finish by themselves. Both are ignored in a MultiLEIA stage. |
 | 6 | **Save** | Keeps the changes in the draft. |
 
 Behaviours written by the AI assistant are already placeholder based, so they can be reused with other personas.
@@ -222,6 +223,11 @@ A placeholder is `{{component.field}}` where the component is `persona`, `proble
 | `{{persona.subjectPronoum}}`, `{{persona.objectPronoum}}`, `{{persona.possesivePronoum}}`, `{{persona.possesiveAdjective}}` | The pronouns |
 | `{{problem.description}}`, `{{problem.details}}`, `{{problem.personaBackground}}`, `{{problem.solution}}` | The exercise |
 | `{{behaviour.role}}`, `{{behaviour.process}}` | The role and the process |
+| `{{rubric.name}}`, `{{rubric.criteria}}`, `{{rubric.markdown}}`, `{{rubric.evaluationPrompt}}`, `{{rubric.sections}}` | The [rubric](rubrics.md) of the LEIA, when it has one |
+| `{{previousStage.outputs.conversation}}`, `{{previousStage.outputs.submitedSolution}}` | What the student did in an earlier stage of the activity |
+| `{{previousStage.leia.problem.description}}` and the other fields of that problem | The problem of an earlier stage |
+
+The three `previousStage` families only make sense in an activity with several stages, and a LEIA that uses them cannot be tested in the Designer. See [Use the output of an earlier stage](activities.md#use-the-output-of-an-earlier-stage).
 
 A placeholder that stands alone in a field takes the whole value, even when it is a list. An unknown placeholder is left as it is, so check the preview when you type one by hand.
 

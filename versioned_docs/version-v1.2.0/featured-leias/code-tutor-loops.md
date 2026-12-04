@@ -28,14 +28,14 @@ authors:
 - **Text demo**: [chat with Edgar](https://workbench.leia.ovh/?code=RMW20KV8ELLQ5NP30&email=_test_demo). The code editor takes the left half of the screen and the chat the right half.
 - **Voice demo**: [talk to Edgar](https://workbench.leia.ovh/?code=RMW20MAYDU12EJGQF&email=_test_demo). Needs a microphone. Edgar's avatar and the code editor share the screen; you speak and he answers aloud.
 
-Press **Start session**, then **Continue Task** in the instructions dialog. A good first message is the one suggested under **Try typing**: "Hi Edgar! I've read the exercise. Could you help me think through the first step before I start coding?"
+Press **Start session**, then **Start Stage 1** on the stage screen. A good first message is the one suggested under **Try typing**: "Hi Edgar! I've read the exercise. Could you help me think through the first step before I start coding?"
 :::
 
 ## What the student does
 
 The student writes `filter_and_double(numbers)`: it receives a list of integers and returns a new list with the numbers that are even and greater than 10, each multiplied by two, in their original order. List comprehensions, `lambda`, `filter()` and `map()` are forbidden, because the point of the exercise is to combine a filter and a transformation inside a single `for ... in ...` loop. An empty list, or a list with no matching numbers, returns an empty list.
 
-The editor opens with the function signature and a `pass` body. **Run tests** executes four test cases in the browser: mixed values, no matches, empty list, and negative and edge values. When the student is satisfied they press **Send Solution**. The language model then grades the code against the reference solution and the evaluation criteria of the problem (a `for` loop, a new list, the right filter, the doubling, the order, no advanced tools) and the student sees the evaluation at once.
+The editor opens with the function signature and a `pass` body. The widget has four test cases that run in the browser: mixed values, no matches, empty list, and negative and edge values. When the student is satisfied they press **Continue to solution** and then **Send solution**. The language model then grades the code against the reference solution and the evaluation criteria of the problem (a `for` loop, a new list, the right filter, the doubling, the order, no advanced tools) and the student sees the evaluation at once.
 
 ## How the LEIA behaves
 

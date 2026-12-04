@@ -28,14 +28,14 @@ authors:
 - **Text demo**: [chat with Nora](https://workbench.leia.ovh/?code=RMW20RM8EF100PPEH&email=_test_demo). The code editor takes the left half of the screen and the chat the right half.
 - **Voice demo**: [talk to Nora](https://workbench.leia.ovh/?code=RMW20SWBRJCP9HLYV&email=_test_demo). Needs a microphone. Nora's avatar and the code editor share the screen.
 
-Press **Start session**, then **Continue Task**. Suggested first message: "Hi Nora! I've read the anagram exercise. Could you give me a hint on how to approach it without telling me the code?"
+Press **Start session**, then **Start Stage 1**. Suggested first message: "Hi Nora! I've read the anagram exercise. Could you give me a hint on how to approach it without telling me the code?"
 :::
 
 ## What the student does
 
-The student writes `isAnagram(s, t)`: it returns `true` when `t` is an anagram of `s`, that is, the same letters with the same counts in any order, and `false` otherwise. The editor opens with the function signature, and **Run tests** executes six test cases in the browser: empty strings, a simple anagram, different lengths, same letters with different counts, a case-sensitive mismatch and repeated letters.
+The student writes `isAnagram(s, t)`: it returns `true` when `t` is an anagram of `s`, that is, the same letters with the same counts in any order, and `false` otherwise. The editor opens with the function signature, and the widget has six test cases that run in the browser: empty strings, a simple anagram, different lengths, same letters with different counts, a case-sensitive mismatch and repeated letters.
 
-The ideas the student is expected to discover on their own are comparing lengths first, realising that order does not matter, and choosing between sorting both strings or counting characters with a map. When the student presses **Send Solution** the language model checks that the function is correct and the student sees the evaluation.
+The ideas the student is expected to discover on their own are comparing lengths first, realising that order does not matter, and choosing between sorting both strings or counting characters with a map. When the student presses **Continue to solution** and then **Send solution**, the language model checks that the function is correct and the student sees the evaluation.
 
 ## How the LEIA behaves
 
