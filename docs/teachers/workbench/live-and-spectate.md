@@ -26,6 +26,20 @@ The owner of the replication and administrators. The spectate links themselves w
 
 The **Live** section of a replication shows the sessions as they happen. You see who has joined, how far each conversation has gone, the flags raised by the supervisor, and you can open any conversation in a read-only window that updates in real time. Nothing you do here changes a session. There is no button to pause, nudge or close a student.
 
+This video opens the live dashboard of a replication while a student is in the middle of a session, follows the session, its message counter and its supervisor flag, watches it in the spectator view and opens **Share link** (1 minute, no sound, the waits for the AI are sped up). It uses `docs-demo-library-booking-supervised`, a LEIA made for this documentation; the spectate link is blurred.
+
+<video
+  controls
+  muted
+  playsInline
+  preload="metadata"
+  width="100%"
+  poster={require('../../img/teachers/live/live-dashboard-poster.webp').default}
+  aria-label="Video: the live dashboard of a replication, a session followed live, its supervisor flag and the spectator view">
+  <source src={require('../../img/teachers/live/live-dashboard.mp4').default} type="video/mp4" />
+  Your browser cannot play this video. Follow the steps below.
+</video>
+
 ## The dashboard
 
 ### Open the dashboard

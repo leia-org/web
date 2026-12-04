@@ -29,6 +29,20 @@ The owner of the replication and administrators. People who received a **share l
 
 A replication has three sections of settings that apply to every LEIA in it. **General** holds the links, the code and the switches that decide when and how students can join. **Settings** holds the external form. **Data Usage** holds the consent options. The per-LEIA settings, such as the model and the automatic evaluation, are on the [LEIA settings page](leia-settings.md).
 
+This video creates a replication, gives each LEIA a model and turns on **Active** and **Repeatable** with a 45-minute limit (just under 1.5 minutes, no sound). It uses `docs-demo-requirements-interviews`, an activity made for this documentation.
+
+<video
+  controls
+  muted
+  playsInline
+  preload="metadata"
+  width="100%"
+  poster={require('../../img/teachers/workbench/create-replication-poster.webp').default}
+  aria-label="Video: creating a replication in the Workbench and configuring its LEIAs and switches">
+  <source src={require('../../img/teachers/workbench/create-replication.mp4').default} type="video/mp4" />
+  Your browser cannot play this video. Follow the steps below.
+</video>
+
 ## General
 
 ### Share the activity with students

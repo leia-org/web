@@ -31,6 +31,20 @@ The owner of the replication, administrators and anyone with its share link.
 
 The **LEIAs** section of a replication lists every LEIA of the activity under the stage it belongs to, **Stage 1 · name**, **Stage 2 · name** and so on. Each one has its own page with the switches that decide what the student does at the end, which model plays the character and whether the student talks or types. Changes in the **Conversation** block, in the **Previous stage buttons** and in the infographic options are saved at once. Changes in the **Runner** block need the **Save** button.
 
+This video creates a replication, opens each of its LEIAs in **LEIAs**, chooses the model in the **Runner** block and saves it (just under 1.5 minutes, no sound). It uses `docs-demo-requirements-interviews`, an activity made for this documentation.
+
+<video
+  controls
+  muted
+  playsInline
+  preload="metadata"
+  width="100%"
+  poster={require('../../img/teachers/workbench/create-replication-poster.webp').default}
+  aria-label="Video: creating a replication in the Workbench and configuring its LEIAs and switches">
+  <source src={require('../../img/teachers/workbench/create-replication.mp4').default} type="video/mp4" />
+  Your browser cannot play this video. Follow the steps below.
+</video>
+
 ## The LEIA page
 
 ### Ask for a solution and grade it

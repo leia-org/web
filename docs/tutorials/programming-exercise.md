@@ -27,6 +27,20 @@ If you want a new exercise similar to one that already exists, start from a [fea
 
 A LEIA with the **Editor** widget becomes a programming tutor. The student writes code in an editor next to the chat, the LEIA reads it, comments on it and runs the tests you defined. The example is the FizzBuzz function in Python with Ada Okafor, a patient tutor who asks guiding questions instead of giving the answer.
 
+This video builds a similar exercise, a palindrome function in JavaScript: the editor widget, its tests and tools, and a try as a student (under 3 minutes, no sound, the waits for the AI are sped up). It comes from [Widgets](../teachers/designer/widgets.md).
+
+<video
+  controls
+  muted
+  playsInline
+  preload="metadata"
+  width="100%"
+  poster={require('../img/teachers/widgets/editor-widget-poster.webp').default}
+  aria-label="Video: adding the code editor widget to a LEIA, configuring its tests and tools, and testing it">
+  <source src={require('../img/teachers/widgets/editor-widget.mp4').default} type="video/mp4" />
+  Your browser cannot play this video. Follow the steps below.
+</video>
+
 ## What you need
 
 - An account with the advanced role.
