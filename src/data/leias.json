@@ -2,25 +2,25 @@
     {
         "name": "LEIA Voice Mode",
         "description": "You can talk to the LEIA with your own voice! Close the instructions, start speaking and the LEIA answers aloud, which is handy while your hands are on the keyboard. Try the Python loops tutor in voice mode!",
-        "image": "/leias_images/Leia_voice_mode.png",
+        "image": "/leias_images/Leia_voice_mode.webp",
         "link": "https://workbench.leia.ovh/?code=RMW20MAYDU12EJGQF&email=_test_demo"
     },
     {
         "name": "LEIA Programming Lesson",
         "description": "Some LEIAs can teach you how to code, from JavaScript to Python and beyond. They can run tests to check your solution and help you improve. You can even interact with them using your voice!",
-        "image": "/leias_images/Leia_programming_lesson.png",
+        "image": "/leias_images/Leia_programming_lesson.webp",
         "link": "https://workbench.leia.ovh/?code=RMW20RM8EF100PPEH&email=_test_demo"
     },
     {
         "name": "LEIA Requirements Elicitation",
         "description": "A LEIA can play the client of a software project. Interview them to discover the requirements, draw your model on the platform and get it graded automatically, with feedback on what is missing.",
-        "image": "/leias_images/Requirements_elicitation.png",
+        "image": "/leias_images/Requirements_elicitation.webp",
         "link": "https://workbench.leia.ovh/?code=RMW1ZMJVYSGWUUZCD&email=_test_demo"
     },
     {
         "name": "LEIA Game Mode",
         "description": "You can play games with the LEIA! In the secret word game, Timmy thinks of a word and you guess it by asking questions he can only answer with yes or no.",
-        "image": "/leias_images/Leia_game_mode.png",
+        "image": "/leias_images/Leia_game_mode.webp",
         "link": "https://workbench.leia.ovh/?code=RMW20H00NP1G9OO5G&email=_test_demo"
     }
 ]
