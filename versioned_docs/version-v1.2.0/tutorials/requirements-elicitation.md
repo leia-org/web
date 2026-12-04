@@ -34,7 +34,7 @@ The classic LEIA. The student plays the analyst, the LEIA plays a client who kno
 
 ## 1. Design the LEIA
 
-This video creates this same LEIA, Helen Park and her library, with the AI assistant, asks it two questions and finishes it (about 2.5 minutes, no sound, the waits for the AI are sped up). It goes straight to **Review LEIA**, without the edits of steps 4 to 12, and its names start with `docs-demo-`. It comes from [Create a LEIA with the AI assistant](../teachers/designer/create-leia.md).
+This video creates this same LEIA, Helen Park and her library, with the AI assistant, asks it two questions and finishes it (under 2.5 minutes, no sound, the waits for the AI are sped up). It goes straight to **Review LEIA**, without the edits of steps 4 to 12, and its names start with `docs-demo-`. It comes from [Create a LEIA with the AI assistant](../teachers/designer/create-leia.md).
 
 <video
   controls
@@ -107,7 +107,7 @@ See [Replication settings](../teachers/workbench/replication-settings.md) and [L
 
 ## 4. During the class
 
-This video shows what your students do meanwhile in a replication of the same interview: they join with the code, interview Helen, send the diagram and read the evaluation (about 2 minutes, no sound, the waits for the AI are sped up). It comes from [What students see](../teachers/workbench/students.md).
+This video shows what your students do meanwhile in a replication of the same interview: they join with the code, start the stage, interview Helen, send the diagram and read the evaluation (just over 1.5 minutes, no sound, the waits for the AI are sped up). It comes from [What students see](../teachers/workbench/students.md).
 
 <video
   controls

@@ -32,7 +32,7 @@ If you want a new exercise similar to one that already exists, start from a [fea
 
 This page follows the creation of a complete LEIA from a one-paragraph description, and explains every control of the design screen on the way. The example is a requirements interview with Helen Park, the manager of a small university library. Expect fifteen minutes the first time.
 
-This video shows the same example from start to finish. It goes through the brief, the assistant writing the persona, the behaviour and the problem, a short [test chat](#test-before-saving) and **Finish LEIA** (2.5 minutes, no sound, the waits for the AI are sped up). Its names start with `docs-demo-` because it was made for this documentation. It was recorded before the assistant asked you to approve its changes, so it shows green confirmation lines where the [proposal card](#review-what-the-assistant-proposes) appears today.
+This video shows the same example from start to finish. It goes through the brief, the two proposals of the assistant and **Apply changes**, a short [test chat](#test-before-saving), the names in **Review** and **Finish LEIA** (under 2.5 minutes, no sound, the waits for the AI are sped up). Its names start with `docs-demo-` because it was made for this documentation. The account already had a persona called Helen Park, so the assistant reuses it.
 
 <video
   controls
@@ -116,8 +116,9 @@ The assistant never changes your draft by itself. When it has finished, a **Prop
 1. Read the rows of the card, one for each component, for example **Create Problem**, **Create Behaviour** and **Reuse Persona**, plus a **LEIA title** row.
 2. Click the name of a field under a row to read its text.
 3. Press **Apply changes** (6 in the card below). The line "Applied the proposed changes to the draft" appears and the preview fills in.
-4. Check that the chip of the preview reads **Ready to test** (2).
-5. Change the title (3) if you do not like the suggestion.
+4. If a card of the preview still reads "Waiting for the assistant to create this component", ask for that component in a new message, for example "Add the persona Helen Park", and apply the card that follows. The first proposal often brings the problem and the behaviour and leaves the persona for a second message.
+5. Check that the chip of the preview reads **Ready to test** (2).
+6. Change the title (3) if you do not like the suggestion.
 
 **Test LEIA** (5) and **Review LEIA** (6) are now enabled.
 
@@ -172,7 +173,7 @@ You can keep talking to the assistant. "Make Helen more reluctant to give detail
 
 You can also click a card and edit the fields yourself. Edited components are marked as new, so a new persona, problem or behaviour is created when you finish, even if the assistant reused an existing one. When the assistant edits a component that came from the library, it works on a copy named after the original with `-copy` at the end, and the original stays as it was.
 
-This video loads a LEIA with **Design from this**, asks the assistant to make the character more reluctant to give details, edits the persona by hand and then leaves with **Discard and leave**, so nothing is saved (under a minute, no sound, the wait for the AI is sped up). The LEIA is `docs-demo-library-booking-system`, made for this documentation. Like the video above, it predates the proposal card.
+This video loads a LEIA with **Design from this**, asks the assistant to make the character more reluctant to give details, applies the edit it proposes for the behaviour, edits the persona by hand and then leaves with **Discard and leave**, so nothing is saved (under a minute, no sound, the wait for the AI is sped up). The LEIA is `docs-demo-library-booking-system`, made for this documentation.
 
 <video
   controls

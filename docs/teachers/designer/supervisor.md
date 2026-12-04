@@ -105,5 +105,6 @@ Each flag has a **category** chosen by the supervisor, a **severity** (low, medi
 
 - The supervisor only works with OpenAI. If the LEIA itself runs on another provider, give the supervisor its own OpenAI key. Without one the supervisor is silently skipped.
 - The nudge is delivered with the next LEIA answer, not immediately.
+- With **Every N messages**, the first pass runs after the first exchange and the following ones every N messages. With a long period, what happens in between waits for the next pass or for the pass at the end of the session.
 - It works in text sessions and in Luke voice sessions. It does not run in the legacy OpenAI Realtime voice mode.
 - Supervisor settings are part of the LEIA. To change them, design a new LEIA from the existing one.

@@ -30,7 +30,7 @@ This page follows a student from the join code to the end of the activity, so yo
 
 Every activity runs as one or more **stages**. A plain activity has a single stage, so students see "Stage 1" on their screens even when you never touched the stages of the activity. See [Activities with several stages](#activities-with-several-stages) for what changes when there are more.
 
-This video follows one student through a whole session, from the join code to the evaluation (about 2 minutes, no sound, the waits for the AI are sped up). It uses the replication `docs-demo-library-booking-supervised` and the identifier `docs-demo-maria@example.com`, both made for this documentation. It was recorded before the stage screens described below existed, so some buttons carry their previous names.
+This video follows one student through a whole session, from the join code and the stage screen to the evaluation, and then tries to join again (just over 1.5 minutes, no sound, the waits for the AI are sped up). It uses the replication `docs-demo-library-booking-supervised` and the identifier `docs-demo-lucia@example.com`, both made for this documentation.
 
 <video
   controls
@@ -39,7 +39,7 @@ This video follows one student through a whole session, from the join code to th
   preload="metadata"
   width="100%"
   poster={require('../../img/teachers/students/student-session-poster.webp').default}
-  aria-label="Video: a student joins a replication, talks to the LEIA, submits a diagram and reads the evaluation">
+  aria-label="Video: a student joins a replication, starts the stage, talks to the LEIA, sends a diagram and reads the evaluation">
   <source src={require('../../img/teachers/students/student-session.mp4').default} type="video/mp4" />
   Your browser cannot play this video. Follow the steps below.
 </video>
@@ -244,6 +244,20 @@ A student who enters the code again after finishing is stopped at the login form
 ## Activities with several stages
 
 When the [activity has more than one stage](../designer/activities.md#conversation-flow), the student goes through them in order, each with its own stage screen, conversation, optional solution and completion screen.
+
+This video shows an activity with two stages. After a short look at how the teacher set it up, a student finishes stage 1, moves on to stage 2, opens the conversation and the solution of stage 1 from there and completes the activity (2.5 minutes, no sound, the waits for the AI are sped up). It uses the replication `docs-demo-library-two-rounds` and the identifier `docs-demo-nora@example.com`, both made for this documentation.
+
+<video
+  controls
+  muted
+  playsInline
+  preload="metadata"
+  width="100%"
+  poster={require('../../img/teachers/activities/two-stages-poster.webp').default}
+  aria-label="Video: a student goes through an activity with two stages and looks back at the first one">
+  <source src={require('../../img/teachers/activities/two-stages.mp4').default} type="video/mp4" />
+  Your browser cannot play this video. Follow the steps below.
+</video>
 
 1. The student finishes Stage 1 and reads its completion screen, **Stage 1 completed**, "Stage 2 is next".
 2. The student presses **Continue to Stage 2**.

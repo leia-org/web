@@ -186,6 +186,20 @@ Once a transcript is stored, the chip turns into **Chat Messages** and the eye i
 
 An activity is a list of stages, shown under **Activity stages** when you expand it. Students go through the stages in order and move on with **Continue to Stage 2** in the Workbench. See [Activities with several stages](../workbench/students.md#activities-with-several-stages) for what they see. A new activity has one stage, which is all most classes need. Each stage has its own **Conversation mode**.
 
+This video follows an activity with two stages from the Designer to the student. It shows the stages of the activity, the **Previous stage buttons** of its replication, and a student who finishes stage 1, opens the conversation and the solution of stage 1 from stage 2 and completes the activity (2.5 minutes, no sound, the waits for the AI are sped up). It uses `docs-demo-library-two-rounds`, an activity made for this documentation.
+
+<video
+  controls
+  muted
+  playsInline
+  preload="metadata"
+  width="100%"
+  poster={require('../../img/teachers/activities/two-stages-poster.webp').default}
+  aria-label="Video: an activity with two stages, from its stages in the Designer to a student who completes both">
+  <source src={require('../../img/teachers/activities/two-stages.mp4').default} type="video/mp4" />
+  Your browser cannot play this video. Follow the steps below.
+</video>
+
 ### Add, move or remove stages
 
 1. Expand the activity.
