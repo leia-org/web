@@ -1,5 +1,5 @@
 ---
-sidebar_position: 8
+sidebar_position: 9
 tags:
   - contributing
   - documentation
@@ -38,13 +38,14 @@ The official LEIA documentation website. This contains the site you are reading 
 | Prism | Code syntax highlighting |
 | Lucide React | Icon library |
 | MDX | Markdown with embedded React components |
-| GitHub Pages | Hosting and deployment |
+| markdownlint | Markdown style checks |
+| GitHub Actions + GitHub Pages | Build, pull request previews, hosting and deployment |
 
 ---
 
 ## Prerequisites
 
-- **Node.js** >= 18.x
+- **Node.js** 22, the version the CI uses
 - **npm**
 
 No environment variables are required for local development.
@@ -55,29 +56,46 @@ No environment variables are required for local development.
 
 ```text
 web/
-├── docs/                        # All documentation content (Markdown / MDX)
+├── docs/                        # Documentation of the next version (Markdown / MDX)
 │   ├── img/                     # Images organised by category
 │   ├── introduction/            # Getting started docs
 │   ├── teachers/                # Teacher guide (Designer, Workbench, students, FAQ)
 │   ├── tutorials/               # Quick start and teaching scenarios
+│   ├── featured-leias/          # One page per featured LEIA
 │   ├── installation/            # Simple guide to install and deploy LEIA
-│   └── contributing/            # This section
+│   ├── contributing/            # This section
+│   ├── Team/                    # Team page
+│   └── support.md               # Help and support
+├── versioned_docs/              # One snapshot of docs/ per released version
+├── versioned_sidebars/          # Sidebar of each released version
+├── versions.json                # List of released versions, newest first
 ├── src/                         # React source code
 │   ├── components/              # Landing page components (Hero, Features, About…)
 │   ├── css/
 │   │   └── custom.css           # Global styles (Tailwind imports + custom utilities)
+│   ├── data/                    # JSON data of the landing and team pages (LEIAs, people, universities)
 │   ├── lib/
 │   │   └── utils.ts             # Shared utility functions
 │   ├── pages/
-│   │   └── index.js             # Landing page entry point
+│   │   ├── index.js             # Landing page entry point
+│   │   └── versions.js          # Page that lists the documentation versions
 │   └── theme/                   # Swizzled Docusaurus components
+│       ├── DocTagsListPage/     # Custom tags page
 │       ├── Footer/              # Custom footer
 │       ├── Navbar/              # Custom navbar
 │       └── NavbarItem/          # Custom navbar items
-├── static/                      # Static assets (logo, favicon, social card)
+├── static/                      # Static assets
+│   ├── img/                     # Logo, favicon, social card
+│   ├── landing-clips/           # Video clips of the landing page
+│   ├── leias_images/            # Pictures of the LEIAs on the landing page
+│   └── universities_images/     # Logos of the universities
+├── .github/
+│   ├── workflows/               # ci.yml (pull requests) and deploy.yml (publication)
+│   └── scripts/                 # Preview logic used by the workflows, with its tests
 ├── docusaurus.config.js         # Main Docusaurus configuration
 ├── sidebars.js                  # Sidebar structure definition
 ├── tailwind.config.js           # TailwindCSS configuration
+├── .markdownlint.json           # Markdown lint rules
 └── package.json                 # Dependencies and npm scripts
 ```
 
@@ -115,13 +133,14 @@ The site will be available at `http://localhost:3000` with hot-reload enabled.
 | Dev server | `npm start` | Start local dev server with hot-reload |
 | Build | `npm run build` | Build the production-ready static site |
 | Serve | `npm run serve` | Serve the built site locally for testing |
-| Deploy | `npm run deploy` | Build and push to the `gh-pages` branch |
 | Clear cache | `npm run clear` | Delete the Docusaurus build cache |
 | Write translations | `npm run write-translations` | Generate i18n translation files |
 | Write heading IDs | `npm run write-heading-ids` | Auto-generate anchor IDs for headings |
 | Lint Markdown | `npm run lint:md` | Check Markdown files for style issues |
 | Lint Markdown (fix) | `npm run lint:md:fix` | Auto-fix Markdown style issues |
 | Version docs | `npm run docs:version <version>` | Snapshot current docs as a new version |
+
+`package.json` also has `npm run deploy`, the Docusaurus command that pushes a build to the `gh-pages` branch. Do not use it: the site is published by the GitHub Actions workflow described in [Deployment](#deployment).
 
 ---
 
@@ -158,6 +177,13 @@ graph LR
 
 ### Versioning
 
+The site serves several versions of the documentation:
+
+- `docs/` is the **Next** version, published under `/docs/next`.
+- `versioned_docs/version-<version>/` holds one snapshot per released version. The newest one in `versions.json` is what readers get at `/docs`.
+
+A change made only in `docs/` is therefore not visible at `/docs` until the next version is cut. To correct the documentation that readers see today, apply the same change in `docs/` and in the folder of the latest version under `versioned_docs/`.
+
 To snapshot the current docs as a new version:
 
 ```bash
@@ -172,6 +198,17 @@ This creates a `versioned_docs/version-<version>/` folder and adds the version t
 - Use predefined Tailwind classes and custom utilities such as `.glass-card` and `.glass-panel`.
 - Follow the LEIA brand: **Vibrant Violet** primary (`#7c3aed`), dark slate backgrounds.
 - Do not add inline styles. Use Tailwind classes or extend `custom.css`.
+
+---
+
+## Deployment
+
+Publication is automatic and runs through two GitHub Actions workflows:
+
+- **`.github/workflows/ci.yml`** runs on every pull request. It lints the Markdown (`npm run lint:md`) and builds the site. A failing lint or a broken link fails the check.
+- **`.github/workflows/deploy.yml`** publishes to GitHub Pages. A push to `main` rebuilds and deploys the production site at [leia.ovh](https://leia.ovh). A successful pull request build is published as a preview at `https://leia.ovh/pr-preview/pr-<number>/`, and a bot comment in the pull request links to it. The preview is removed when the pull request is closed or merged.
+
+In a preview, open `/docs/next/` to see the changes made in `docs/`.
 
 ---
 
@@ -205,4 +242,4 @@ This creates a `versioned_docs/version-<version>/` folder and adds the version t
 
 6. Use **Conventional Commits** for your commit messages (`docs:`, `feat:`, `fix:`, etc.).
 
-7. Open a Pull Request. **Include screenshots** for any visual or layout changes.
+7. Open a Pull Request against `main`. **Include screenshots** for any visual or layout changes.
