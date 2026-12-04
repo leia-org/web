@@ -180,7 +180,7 @@ Each LEIA message carries the name of the character who speaks, Helen (1) and Om
 
 ![Supervisor nudge](../../img/teachers/students/08-supervisor-nudge.webp)
 
-When the supervisor is enabled with nudges, the student may receive a short amber card (1) with a coaching message. It can be dismissed. The flags themselves never reach the student.
+When the supervisor is enabled with nudges, the student may receive a short amber card (1) with a coaching message. It arrives with the LEIA's answer to the next message and can be dismissed. The flags themselves never reach the student.
 
 ## Submit a solution
 

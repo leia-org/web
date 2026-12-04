@@ -39,11 +39,14 @@ Design one LEIA per character with the assistant. Each needs its own persona and
 
    > Create a requirements-elicitation activity about a library booking system. The persona is Helen Park, the manager of a small university library ... (the LEIA of the [requirements interview scenario](requirements-elicitation.md))
 
-2. Click the **Behaviour** card and ask for short answers in **Description**. In a group conversation long monologues are tiring. Press **Save**.
-3. Press **Review LEIA**, type the **New LEIA name** and press **Finish LEIA**.
-4. Press **Go to LEIAs**, then **Design** again, and repeat with the next character. For the meeting example the second brief was
+2. Read the **Proposed draft changes** card. If it reuses the persona or the behaviour of another LEIA, press **Ask for changes** and ask for a new persona and a new behaviour. Otherwise press **Apply changes**.
+3. Click the **Behaviour** card and ask for short answers in **Description**. In a group conversation long monologues are tiring. Press **Save**.
+4. Press **Review LEIA**, type the **New LEIA name** and press **Finish LEIA**.
+5. Press **Go to LEIAs**, then **Design** again, and repeat with the next character. For the meeting example the second brief was
 
    > Create a requirements-elicitation activity for a meeting about a library booking system. The persona is Omar Haddad, the IT manager of the university, who cares about security, single sign-on and hosting costs and often disagrees with the library manager about priorities.
+
+   Instead of a placeholder problem, you may ask the assistant to reuse the problem of the first character, for example "Now reuse the problem library-booking-system."
 
 The library lists one LEIA per character.
 
@@ -72,7 +75,7 @@ The activity is ready to replicate. Administrators may also press **Publish** so
 1. Press **Replicate** on the activity. The Workbench opens it in a new tab.
 2. Press **Create Replication**, type the **Replication Name** and press **Create**.
 3. Choose **LEIAs** in the sub-menu of the replication. A **MultiLEIA activity** banner summarises the flow.
-4. Open each LEIA, set its **Model** and **API key**, leave **Audio mode** on **None** and press **Save**. Without a model and a key on every LEIA the replication cannot be activated, and voice is not available in MultiLEIA.
+4. Each LEIA starts with a model of your default key. To use another one, open each LEIA, choose its **Model** and press **Save**. Leave **Audio mode** on **None**, voice is not available in MultiLEIA.
 5. Press **Test activity** at the top of the page and try the meeting.
 6. Choose **General** in the sub-menu and turn on **Active**.
 7. Copy the **Student link** and give it to your students.
