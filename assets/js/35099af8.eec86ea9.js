@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkleia_docs=self.webpackChunkleia_docs||[]).push([[602],{44664:t=>{t.exports=JSON.parse('{"tag":{"label":"auth","permalink":"/docs/tags/auth","allTagsPath":"/docs/tags","count":1,"items":[{"id":"contributing/auth","title":"Auth (leia-auth)","description":"Repository: leia-org/leia-auth","permalink":"/docs/contributing/auth"}],"unlisted":false}}')}}]);
