@@ -33,7 +33,7 @@ The official LEIA documentation website. This contains the site you are reading 
 | React 19 + TypeScript | UI components and custom pages |
 | TailwindCSS 3 | Utility-first styling |
 | @tailwindcss/typography | Prose styles for Markdown content |
-| Framer Motion | Animations on the landing page |
+| Framer Motion | Animations of the navbar |
 | Mermaid.js | Diagram rendering inside docs |
 | Prism | Code syntax highlighting |
 | Lucide React | Icon library |
@@ -70,10 +70,11 @@ web/
 ├── versioned_sidebars/          # Sidebar of each released version
 ├── versions.json                # List of released versions, newest first
 ├── src/                         # React source code
-│   ├── components/              # Landing page components (Hero, Features, About…)
+│   ├── components/              # Shared buttons
+│   │   └── landing/             # Sections, portraits and styles of the landing page
 │   ├── css/
 │   │   └── custom.css           # Global styles (Tailwind imports + custom utilities)
-│   ├── data/                    # JSON data of the landing and team pages (LEIAs, people, universities)
+│   ├── data/                    # JSON data of the landing and team pages (cast, people, universities)
 │   ├── lib/
 │   │   └── utils.ts             # Shared utility functions
 │   ├── pages/
@@ -87,7 +88,6 @@ web/
 ├── static/                      # Static assets
 │   ├── img/                     # Logo, favicon, social card
 │   ├── landing-clips/           # Video clips of the landing page
-│   ├── leias_images/            # Pictures of the LEIAs on the landing page
 │   ├── team/                    # Photos of the Team page without a GitHub avatar
 │   └── universities_images/     # Logos of the universities
 ├── .github/
