@@ -15,7 +15,7 @@ export default function NavbarLogo(): ReactNode {
       <img
         src={logoSrc}
         alt={logo?.alt || "LEIA Logo"}
-        className="w-8 h-8 object-contain"
+        className="w-8 h-8 object-contain dark:invert"
       />
       <span className="font-medium text-black dark:text-white">LEIA</span>
     </Link>

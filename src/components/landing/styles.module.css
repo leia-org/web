@@ -71,14 +71,6 @@
   text-decoration: underline !important;
 }
 
-:global(html.landing-page[data-theme='dark'] .navbar img) {
-  filter: invert(1);
-}
-
-:global(html.landing-page .navbar li) {
-  list-style: none;
-}
-
 :global(html.landing-page .navbar .navbar__link),
 :global(html.landing-page .navbar .modern-button) {
   white-space: nowrap;
@@ -738,10 +730,6 @@
 
 /* Responsive */
 @media (max-width: 996px) {
-  :global(html.landing-page .navbar [class*='navbarSearchContainer']) {
-    position: static;
-  }
-
   .heroGrid,
   .sectionHead,
   .stepsGrid,
