@@ -1,0 +1,50 @@
+[
+  {
+    "id": "nora",
+    "name": "Nora Aran",
+    "role": "Computer science teacher",
+    "pitch": "Solve the anagram problem in JavaScript with her hints. Ask her for the code and she will say no.",
+    "text": "RMW20RM8EF100PPEH",
+    "voice": "RMW20SWBRJCP9HLYV"
+  },
+  {
+    "id": "sara",
+    "name": "Sara Aran",
+    "role": "Owner of a chain of theaters",
+    "pitch": "She wants to sell tickets online. Interview her and draw the model. She is busy and only answers what you ask.",
+    "text": "RMW1ZMJVYSGWUUZCD",
+    "voice": "RMW203MK1WB9WW18L"
+  },
+  {
+    "id": "edgar",
+    "name": "Edgar Dijkstra",
+    "role": "Python teacher",
+    "pitch": "Write a loop that filters and doubles a list. He is patient, and a little absent-minded about details.",
+    "text": "RMW20KV8ELLQ5NP30",
+    "voice": "RMW20MAYDU12EJGQF"
+  },
+  {
+    "id": "timmy",
+    "name": "Timmy",
+    "role": "Friend, 23, mad about Italy",
+    "pitch": "He is thinking of a word. You have to guess it, and he can only answer yes or no.",
+    "text": "RMW20H00NP1G9OO5G",
+    "voice": "RMW20I71S0Q8DGIR8"
+  },
+  {
+    "id": "socrates",
+    "name": "Sócrates",
+    "role": "Philosopher, Athens",
+    "pitch": "Tell him what justice is and defend it. He will look for the counterexample.",
+    "text": "RMW212TJ9RDSNGDEF",
+    "voice": "RMW2144IANUO7XRHX"
+  },
+  {
+    "id": "maxine",
+    "name": "Maxine Mazatzin",
+    "role": "Credit analyst in Madrid",
+    "pitch": "Find out what happens to a loan application, one question at a time, and model the process in BPMN.",
+    "text": "RMW20P7WLCK9S4R2J",
+    "voice": "RMW20QAA4M9IXI433"
+  }
+]

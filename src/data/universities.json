@@ -1,32 +1,30 @@
 [
   {
     "name": "University of Seville",
-    "icon": "/universities_images/seville.jpg"
+    "logo": "/universities_images/seville.webp"
   },
   {
     "name": "UC Berkeley",
-    "icon": "/universities_images/Berkley.jpg"
+    "logo": "/universities_images/berkeley.webp"
   },
   {
     "name": "Carnegie Mellon University",
-    "icon": "/universities_images/Carnegie_Mellon_University_seal.svg.png"
+    "logo": "/universities_images/carnegie-mellon.webp"
   },
   {
-    "name": "U. de Glasgow",
-    "icon": "/universities_images/UofG_Coat_of_Arms.png"
+    "name": "University of Glasgow",
+    "logo": "/universities_images/glasgow.webp"
   },
   {
     "name": "Aalto University",
-    "icon": "/universities_images/Aalto.jpg"
+    "logo": "/universities_images/aalto.webp"
   },
   {
     "name": "University of Córdoba",
-    "icon": "/universities_images/Logo_UCO.png"
+    "logo": "/universities_images/cordoba.webp"
   },
   {
     "name": "University of Cádiz",
-    "icon": "/universities_images/Logo_UCA.png"
+    "logo": "/universities_images/cadiz.webp"
   }
-
-
 ]
