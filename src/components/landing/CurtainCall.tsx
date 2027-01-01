@@ -2,12 +2,12 @@ import React from 'react'
 import Link from '@docusaurus/Link'
 import clsx from 'clsx'
 
-import cast from '../../data/cast.json'
-import Portrait, { type PortraitName } from './Portrait'
+import LogoSpiral from './LogoSpiral'
 import styles from './styles.module.css'
 
 const CurtainCall: React.FC = () => (
   <section className={styles.curtain} aria-labelledby="curtain-title">
+    <LogoSpiral className={styles.curtainSpiral} />
     <div className={clsx(styles.wrap, styles.curtainText)}>
       <h2 id="curtain-title">Who should your students meet?</h2>
       <div className={styles.actions}>
@@ -18,11 +18,6 @@ const CurtainCall: React.FC = () => (
           Read the teacher guide
         </Link>
       </div>
-    </div>
-    <div className={styles.curtainRow} aria-hidden="true">
-      {cast.map(({ id }) => (
-        <Portrait key={id} name={id as PortraitName} />
-      ))}
     </div>
   </section>
 )

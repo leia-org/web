@@ -4,7 +4,7 @@ import { MessageSquare, Mic } from 'lucide-react'
 import clsx from 'clsx'
 
 import cast from '../../data/cast.json'
-import Portrait, { type PortraitName } from './Portrait'
+import Figure, { type FigureName } from './Figure'
 import styles from './styles.module.css'
 
 const demoUrl = (code: string): string => `https://workbench.leia.ovh/?code=${code}&email=_test_demo`
@@ -37,7 +37,7 @@ const Cast: React.FC = () => (
               Voice
             </Link>
           </div>
-          <Portrait name={id as PortraitName} className={styles.tilePortrait} />
+          <Figure name={id as FigureName} className={styles.tileFigure} />
         </li>
       ))}
     </ul>

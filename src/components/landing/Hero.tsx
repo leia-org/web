@@ -3,7 +3,6 @@ import Link from '@docusaurus/Link'
 import clsx from 'clsx'
 
 import LogoSpiral from './LogoSpiral'
-import Portrait from './Portrait'
 import styles from './styles.module.css'
 
 const CODE = `function isAnagram(s, t) {
@@ -75,7 +74,9 @@ const Hero: React.FC = () => (
         </p>
 
         <div className={styles.reply}>
-          <Portrait name="nora" className={styles.replyPortrait} />
+          <span className={styles.avatar} aria-hidden="true">
+            <LogoSpiral still />
+          </span>
           <div className={styles.replyBubbles}>
             <p className={clsx(styles.bubble, styles.bubbleOne)}>You have 5 passing and 1 failing.</p>
             <p className={clsx(styles.bubble, styles.bubbleTwo)}>

@@ -15,9 +15,6 @@
   --lilac: #cbb8ff;
   --logos: #ffffff;
 
-  --portrait-ink: #17131f;
-  --portrait-paper: #ffffff;
-
   --ifm-background-color: var(--paper);
   --ifm-font-family-base: 'Schibsted Grotesk', system-ui, sans-serif;
   --ifm-heading-font-family: 'Schibsted Grotesk', system-ui, sans-serif;
@@ -306,22 +303,27 @@
   align-items: end;
   display: grid;
   gap: 0.9rem;
-  grid-template-columns: clamp(6.5rem, 12vw, 10.5rem) minmax(0, 1fr);
-  margin-top: 0.5rem;
+  grid-template-columns: clamp(3rem, 6vw - 0.9rem, 4.6rem) minmax(0, 1fr);
+  margin-top: 1rem;
 }
 
-.replyPortrait {
+.avatar {
   background: var(--coral);
-  border-radius: 0.75rem;
+  border-radius: 0.6rem;
   display: block;
-  width: 100%;
+  justify-self: end;
+  padding: 0.55rem;
+  width: 3rem;
+}
+
+.avatar svg {
+  display: block;
 }
 
 .replyBubbles {
   display: grid;
   gap: 0.5rem;
   justify-items: start;
-  padding-bottom: 0.75rem;
   position: relative;
 }
 
@@ -333,7 +335,7 @@
 .typing {
   background: #fff;
   border-radius: 1.1rem 1.1rem 1.1rem 0.2rem;
-  bottom: 0.75rem;
+  bottom: 0;
   display: flex;
   gap: 0.3rem;
   left: 0;
@@ -352,7 +354,7 @@
 .scene figcaption {
   color: #e2d6ff;
   font-size: 0.875rem;
-  margin-top: 1rem;
+  margin: 1rem 0 0 clamp(0rem, 6vw, 5.5rem);
 }
 
 /* Universities */
@@ -428,8 +430,7 @@
   grid-row: span 3;
   grid-template-rows: subgrid;
   margin: 0;
-  overflow: hidden;
-  padding: 2rem clamp(1.25rem, 2.5vw, 2.5rem) 0;
+  padding: 2rem clamp(1.25rem, 2.5vw, 2.5rem) 2.5rem;
 }
 
 .tile:nth-child(2),
@@ -488,11 +489,10 @@
   color: #fff;
 }
 
-.tilePortrait {
-  display: block;
-  justify-self: end;
-  margin-top: 1rem;
-  width: min(82%, 17rem);
+.tileFigure {
+  align-self: end;
+  margin-top: 2.25rem;
+  max-width: 25rem;
 }
 
 .castMore {
@@ -691,8 +691,19 @@
 .curtain {
   background: var(--violet);
   color: #fff;
-  overflow: hidden;
-  padding-top: clamp(4rem, 8vw, 7rem);
+  isolation: isolate;
+  overflow: clip;
+  padding-block: clamp(5rem, 11vw, 9rem);
+  position: relative;
+}
+
+.curtainSpiral {
+  color: var(--violet-line);
+  position: absolute;
+  right: -10rem;
+  top: -16rem;
+  width: 58rem;
+  z-index: -1;
 }
 
 .curtainText {
@@ -703,29 +714,12 @@
   justify-content: space-between;
 }
 
-.curtainRow {
-  display: flex;
-  justify-content: center;
-  margin: clamp(2.5rem, 6vw, 4.5rem) auto 0;
-  max-width: 88rem;
-}
-
-.curtainRow svg {
+/* Figures */
+.figure {
   display: block;
-  flex: 1 1 0;
-  margin-inline: -0.6%;
-  min-width: 0;
-}
-
-/* Portraits */
-.portrait {
   height: auto;
-}
-
-.curl,
-.eyes {
-  transform-box: fill-box;
-  transform-origin: center;
+  overflow: visible;
+  width: 100%;
 }
 
 /* Responsive */
@@ -746,7 +740,8 @@
     top: 6rem;
   }
 
-  .editor {
+  .editor,
+  .scene figcaption {
     margin-left: 0;
   }
 
@@ -845,9 +840,9 @@
     flex-direction: column;
   }
 
-  .tilePortrait {
-    margin-top: 0.75rem;
-    width: 10rem;
+  .tileFigure {
+    margin-top: 1.25rem;
+    padding-left: 1.5rem;
   }
 
   .universitiesRow ul {
@@ -865,8 +860,10 @@
     height: 3rem;
   }
 
-  .curtainRow {
-    margin-inline: -18%;
+  .curtainSpiral {
+    right: -20rem;
+    top: -8rem;
+    width: 44rem;
   }
 }
 
@@ -924,39 +921,6 @@
     animation-delay: 5.2s;
   }
 
-  .eyes {
-    animation: blink 5s linear infinite;
-  }
-
-  .tile:nth-child(2n) .eyes,
-  .curtainRow svg:nth-child(2n) .eyes {
-    animation-delay: -1.7s;
-    animation-duration: 6.3s;
-  }
-
-  .tile:nth-child(3n) .eyes,
-  .curtainRow svg:nth-child(3n) .eyes {
-    animation-delay: -3.1s;
-    animation-duration: 4.4s;
-  }
-
-  .curl {
-    transition: transform 0.9s cubic-bezier(0.3, 0, 0.2, 1);
-  }
-
-  .tile:hover .curl {
-    transform: rotate(360deg);
-  }
-
-  .curtainRow svg {
-    transition: transform 0.25s cubic-bezier(0.2, 0.9, 0.3, 1.4);
-    transform-origin: bottom;
-  }
-
-  .curtainRow svg:hover {
-    transform: scale(1.06);
-  }
-
   @supports (animation-timeline: view()) {
     .heroSpiral {
       animation: unwind linear both;
@@ -964,11 +928,25 @@
       animation-range: 0 100vh;
     }
 
-    .tilePortrait,
-    .curtainRow svg {
-      animation: rise linear both;
-      animation-range: entry 0% entry 90%;
-      animation-timeline: view();
+    .figure {
+      view-timeline: --figure;
+    }
+
+    .figureLine {
+      animation: draw linear both;
+      animation-range: entry 30% entry 100%;
+      animation-timeline: --figure;
+      stroke-dasharray: 1 1;
+    }
+
+    .curtain {
+      view-timeline: --curtain;
+    }
+
+    .curtain path {
+      animation: draw linear both;
+      animation-range: entry 10% entry 100%;
+      animation-timeline: --curtain;
     }
 
     .trailNudge span {
@@ -1020,26 +998,9 @@
   }
 }
 
-@keyframes blink {
-  0%,
-  96%,
-  100% {
-    transform: scaleY(1);
-  }
-  98% {
-    transform: scaleY(0.1);
-  }
-}
-
 @keyframes unwind {
   to {
     transform: rotate(-70deg);
-  }
-}
-
-@keyframes rise {
-  from {
-    transform: translateY(45%);
   }
 }
 
