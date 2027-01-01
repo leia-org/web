@@ -47,7 +47,7 @@ This video creates an activity, adds two LEIAs from the library and shows its st
 
 ## The activities page
 
-Open **Activities** in the sidebar. The page lists your own activities and every published activity of other users. Nobody sees the unpublished activities of other users.
+Open **Activities** in the sidebar. The page lists your own activities and every published activity of other users. Nobody sees the unpublished activities of other users. On [designer.leia.ovh](https://designer.leia.ovh) the published ones are the demo activities of the [featured LEIAs](../../featured-leias/index.md), in text and in voice. The names of the voice ones end in `-voice`.
 
 ### Create an activity
 
@@ -237,7 +237,7 @@ Each new student receives the LEIA of the stage with the fewest sessions so far.
 | 3 | **Remove stage** | Deletes the stage. Disabled while it has LEIAs or when it is the only stage. |
 | 4 | **Conversation mode** | **Single LEIA assignment** gives each student one LEIA of the stage, chosen to balance the load. **MultiLEIA conversation** puts every LEIA of the stage in the same chat. |
 | 5 | **Preferred first LEIA** | In MultiLEIA, the character that opens the conversation by default. |
-| 6 | **Shared problem** | In MultiLEIA, the LEIA whose problem every character plays. It supplies the scenario, the widgets, the solution and the evaluation. The problems of the other LEIAs are ignored. The list shows LEIA names. |
+| 6 | **Shared problem** | In MultiLEIA, the LEIA whose problem every character plays. It supplies the scenario, the solution and the evaluation. Its widgets are ignored. The problems of the other LEIAs are ignored. The list shows LEIA names. |
 | 7 | **Maximum LEIA messages per round** | How many LEIA messages may follow one student message, from 1 to 8. The default is 2. An orchestrator decides who speaks and may stop earlier. |
 | 8 | **Shared task** | A paragraph every character knows, describing the common scenario and the objective. |
 | 9 | **Add stage** | Adds a stage at the end. |

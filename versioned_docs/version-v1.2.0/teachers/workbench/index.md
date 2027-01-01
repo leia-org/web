@@ -80,14 +80,14 @@ The list fetches ten replications at a time, oldest first, and fetches ten more 
 
 ## Experiments
 
-Experiments are the activities of the Designer: your own, published or not, and every activity other users have published. The sidebar entry reads **Experiments** and the page it opens is titled **Activities**. The Workbench does not edit them, it copies them into replications.
+Experiments are the activities of the Designer: your own, published or not, and every activity other users have published. On [workbench.leia.ovh](https://workbench.leia.ovh) the published ones are the demo activities of the [featured LEIAs](../../featured-leias/index.md). The sidebar entry reads **Experiments** and the page it opens is titled **Activities**. The Workbench does not edit them, it copies them into replications.
 
 ![Experiments list](../../img/teachers/workbench/03-experiments.webp)
 
 | # | Control | What it does |
 |---|---|---|
 | 1 | An experiment | The name, the number of LEIAs and the modes they use. A green dot means published. |
-| 2 | Detail panel | Owner, number of LEIAs, modes and dates. |
+| 2 | Detail panel | Whether it is published, number of LEIAs, modes and dates. Administrators also see its owner. |
 | 3 | **Create Replication from this Experiment** | Opens the preview to confirm. It is disabled, with the reason in red under it, when the activity is not ready to be replicated. |
 
 The filters offer **My activities only**, **Published** or **Unpublished** and the modes found in the list. The unpublished ones are your own, and you can replicate them too.

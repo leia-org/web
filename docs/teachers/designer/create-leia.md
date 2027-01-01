@@ -287,7 +287,7 @@ The **Drafts** button of the design screen opens the same list in a dialog, with
 6. Open the **Component code** (8) for a last look if you wish.
 7. Press **Finish LEIA** (10).
 
-The success dialog opens. If an error appears instead, read it, press **Previous** (9), correct that field and press **Finish LEIA** again. "Name already exists" means you must change that name. The server also refuses an empty **Evaluation Prompt** and an empty **Tooltip**.
+The success dialog opens. If an error appears instead, read it, press **Previous** (9), correct that field and press **Finish LEIA** again. "Name already exists" means you must change that name. The server also refuses an empty **Tooltip** in the behaviour.
 
 ![Review step](../../img/teachers/create-leia/08-step2-review.webp)
 

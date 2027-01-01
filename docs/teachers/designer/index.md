@@ -63,7 +63,7 @@ The LEIAs that match appear as rows (7).
 | 7 | A LEIA row | The avatar, the name, the version chip, the publication state, the labels, the first lines of the problem description and the email and role of the owner. |
 
 :::tip Finding your own work quickly
-Combine **Visibility** set to **Private** with a label of your own. The library of a busy server holds hundreds of public LEIAs.
+Combine **Visibility** set to **Private** with a label of your own. On [designer.leia.ovh](https://designer.leia.ovh) the public LEIAs are the nine [featured LEIAs](../../featured-leias/index.md), which appear first in the list.
 :::
 
 ## What you can do with a row

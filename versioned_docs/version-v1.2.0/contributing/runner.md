@@ -138,7 +138,7 @@ The **Example** column shows the value in `.env.example`. A dash means the varia
 | --- | --- | --- |
 | `LANGFUSE_BASE_URL` / `LANGFUSE_PUBLIC_KEY` / `LANGFUSE_SECRET_KEY` | _(empty)_ | Langfuse connection. Tracing is on only when the three are set |
 | `LANGFUSE_TRACING_ENVIRONMENT` | `development` | Environment name attached to the traces |
-| `LANGFUSE_TRACE_CONTENT` | `summary` | `summary` records metadata only. `redacted` adds short text previews with identifiers and credentials masked |
+| `LANGFUSE_TRACE_CONTENT` | `summary` | `summary` records metadata only. `redacted` adds short text previews with identifiers and credentials masked. `full` records the unmasked text of the chat turns that Workbench authorises with `traceConversation`, and metadata only for everything else |
 
 :::warning
 LEIA sessions do not use API keys from `.env`: without leia-auth running (and the same `INTERN_TOKEN` on both sides) no session can start. Change `RUNNER_KEY` and `INTERN_TOKEN` from their defaults before any non-local deployment.
@@ -240,6 +240,15 @@ Authorization: Bearer <RUNNER_KEY>
 ```json
 { "message": "Hello, I need help with this problem." }
 ```
+
+Optional fields:
+
+| Field | Description |
+| --- | --- |
+| `tools` / `toolResults` | Tools the model may call in this turn, and the results of the calls of the previous answer. Send either `message` or `toolResults` |
+| `opening` | Marks an internal request that makes the LEIA speak first, so that it stays out of the participant's history |
+| `context` | Hidden context for this turn, up to 4000 characters. Providers that used it answer with `contextApplied: true` |
+| `traceConversation` | Allows full-text tracing of this turn when `LANGFUSE_TRACE_CONTENT` is `full`. Workbench sends `true` only when the student accepted the data usage consent or was not asked for it |
 
 ### Multi-LEIA sessions
 

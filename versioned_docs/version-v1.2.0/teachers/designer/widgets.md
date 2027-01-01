@@ -25,11 +25,11 @@ authors:
 Every role that can edit a problem can add widgets. Widgets only run on OpenAI models, because LEIA uses tool calls to read, edit and test the code.
 :::
 
-A widget is an extra panel mounted next to the chat. The platform currently offers one widget, the **Editor**, a code editor shared between the student and the LEIA. The student writes code in it, LEIA can read the code, insert comments or corrections, and run the tests you defined. It turns a LEIA into a programming tutor.
+A widget is an extra panel mounted next to the chat. The platform currently offers one widget, the **Editor**, a code editor shared between the student and the LEIA. The student writes code in it and can run the tests you defined. LEIA can read the code, insert comments or corrections, and run the same tests. It turns a LEIA into a programming tutor.
 
 Widgets belong to the **problem**. They are configured in the **Activity setup** panel of the design screen, and the same panel appears at the bottom of the problem editor.
 
-This video adds the editor to a new LEIA, chooses the language, configures the problem, the tests and the tools, and tries it as a student (under 3 minutes, no sound, the waits for the AI are sped up). The LEIA in it, a palindrome tutor, was made for this documentation and is discarded at the end, so it is not in the library.
+This video adds the editor to a new LEIA, chooses the language, configures the problem, the tests and the tools, and tries it in the test chat of the Designer (under 3 minutes, no sound, the waits for the AI are sped up). In the Workbench the student also gets a [**Run tests** button](#what-the-student-sees), which the test chat does not have. The LEIA in it, a palindrome tutor, was made for this documentation and is discarded at the end, so it is not in the library.
 
 <video
   controls
@@ -97,14 +97,27 @@ The test strip under the editor shows the results. **Reset to default** (3) rest
 | 3 | **Reset to default** | Restores the example problem, a `twoSum` function with three tests. |
 | 4 | **Read code** | Lets LEIA read the current content of the editor. |
 | 5 | **Apply edits** | Lets LEIA change the student's code with search and replace operations. LEIA uses it to add comments or fix a line. |
-| 6 | **Run tests** | Lets LEIA run the test suite against the student's code and read the results. It has nothing to run in a language without tests. |
+| 6 | **Run tests** | Lets LEIA run the test suite against the student's code and read the results. It has nothing to run in a language without tests. It does not affect the student's own **Run tests** button. |
 | 7 | **When should LEIA use this tool in this activity?** | Optional guidance per tool. For example "Only run the tests when the student asks you to check the code". |
 
 Each tool has a switch. A tool that is off cannot be used by LEIA at all.
 
 ## What the student sees
 
-The student gets the editor in the slot you chose, with the statement and the starter code. There is no **Run** button. The student asks LEIA to check the code and LEIA runs the tests, so the conversation stays in control of the pace. The test strip under the editor reads "not run yet, ask LEIA to check your code" until the first run and then shows how many tests passed and the failures, with the expected and the obtained values.
+![Code editor widget as seen by the student](../../img/teachers/students/06-widgets.webp)
+
+The student gets the editor (1) in the slot you chose, with the statement and the starter code. When the language is JavaScript or Python and the problem has tests, a **Tests** strip (2) under the editor reads "not run yet" until the first run and then shows how many tests passed and the failures, with the expected and the obtained values.
+
+The tests can be started in two ways:
+
+- **The student presses Run tests** (3). It works at any moment, as many times as they want, without a message to LEIA.
+- **The student asks LEIA to check the code.** LEIA runs the tests with its own tool, if you left the **Run tests** switch on, and comments on the results.
+
+LEIA is not told when the student presses the button, and those runs are not kept in the results of the session. If the student then asks about a failure, LEIA reads the code or runs the tests again. Students can run the tests without asking, so do not write a behaviour that relies on LEIA seeing every run.
+
+**Continue to solution** (4) opens the solution editor with the code already in it.
+
+The test chat of the Designer has no button. There the strip reads "not run yet — ask LEIA to check your code", and only LEIA runs the tests.
 
 JavaScript runs in the browser with a five second limit per run, which catches infinite loops. Python runs in the browser too, through Pyodide, so the first run takes a few seconds while it loads.
 
@@ -114,10 +127,10 @@ Because LEIA writes its hints as comments inside the editor, the submitted code 
 
 | Context | Behaviour |
 |---|---|
-| Designer test chat | The widget panel appears on the right half of the chat screen. |
+| Designer test chat | The widget panel appears on the right half of the chat screen, without the **Run tests** button. |
 | Workbench, text mode | Same layout for the student. **Continue to solution** opens the solution editor with the code of the widget in it, and **Send solution** submits it. |
 | Workbench, Luke voice mode | The widget stays available while the student talks. |
 | Workbench, legacy OpenAI Realtime voice | Not supported. |
-| MultiLEIA activities | The shared problem's widgets are used by every LEIA of the activity. |
+| MultiLEIA stages | Ignored. The chat has no widget panel, even when the shared problem has widgets. |
 
 A replication whose LEIA has widgets only lists OpenAI models in the **Runner** block, and the design screen only lets you test it with an OpenAI key.

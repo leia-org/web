@@ -165,10 +165,13 @@ A LEIA in [transcription mode](../designer/activities.md#transcription-mode) has
 | # | Item | What it is |
 |---|---|---|
 | 1 | Editor | The code editor configured in the problem, with the statement and the starter code. |
-| 2 | Test strip | "not run yet — ask LEIA to check your code" until the LEIA runs the tests, then the number of passed tests and the failures with the expected and obtained values. |
-| 3 | **Continue to solution** | Opens the solution editor with the code of the widget already in it, ready to send. |
+| 2 | **Tests** strip | "not run yet" until the first run, then the number of passed tests and the failures with the expected and obtained values. It appears when the language is JavaScript or Python and the problem has tests. |
+| 3 | **Run tests** | Runs the tests in the browser, as many times as the student wants. The button reads **Running…** meanwhile. |
+| 4 | **Continue to solution** | Opens the solution editor with the code of the widget already in it, ready to send. |
 
-There is no run button. Students ask the LEIA to check their code, the LEIA runs the tests and answers with hints, as Nora does in the example after five of six tests passed.
+Students can also ask the LEIA to check their code. It runs the same tests and answers with hints.
+
+The LEIA does not know when a student has pressed **Run tests**, and those runs do not appear in **Conversations**. In the example the student tells Nora which test fails, and she reads the code in the editor before giving a hint.
 
 ### MultiLEIA
 

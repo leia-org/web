@@ -62,14 +62,11 @@ This video creates this same LEIA, Helen Park and her library, with the AI assis
 9. In **Initial Solution** (7) write a skeleton such as `classDiagram` with one class, so students start from valid syntax.
 10. Press **Save** (12).
 11. Click the **Behaviour** card and read **Description**. A good client behaviour answers only what is asked, stays in role, gives realistic answers and never produces a list of requirements on request.
-12. Write an opening line in **Tooltip**, for example "Hello Helen, could you tell me about your library?". Press **Save**.
+12. Write an opening line in **Tooltip**, for example "Hello `{{persona.firstName}}`, could you tell me about your library?". The placeholder becomes the first name of the persona, so the line still fits if you change the persona. Press **Save**.
 13. Press **Review LEIA**, type a clear **New LEIA name**, add a label for your course in **Labels** and press **Finish LEIA**.
 
-The success dialog confirms that the LEIA exists.
+The success dialog confirms that the LEIA exists. The numbers in steps 5 to 10 refer to the problem editor:
 
-Open the **Behaviour** card and read the description. A good client behaviour answers only what is asked, stays in role, gives realistic answers and never produces a list of requirements on request. The **Tooltip** can be "Hello `{{persona.firstName}}`, could you tell me about your library?": the placeholder becomes the persona's first name, so the line still fits if you swap the persona.
-
-Finish the LEIA with a clear name and a label for your course.
 ![Problem editor](../img/teachers/components/02-problem-editor.webp)
 
 ## 2. Test the interview and the grading
