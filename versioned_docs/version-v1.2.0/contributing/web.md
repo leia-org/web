@@ -71,7 +71,7 @@ web/
 ├── versions.json                # List of released versions, newest first
 ├── src/                         # React source code
 │   ├── components/              # Shared buttons
-│   │   └── landing/             # Sections, portraits and styles of the landing page
+│   │   └── landing/             # Sections, figures and styles of the landing page
 │   ├── css/
 │   │   └── custom.css           # Global styles (Tailwind imports + custom utilities)
 │   ├── data/                    # JSON data of the landing and team pages (cast, people, universities)
