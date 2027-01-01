@@ -41,7 +41,7 @@ The editor opens with the function signature and a `pass` body. The widget has f
 
 - **Socratic.** Edgar asks questions, gives hints and corrects conceptual mistakes. He has the exercise, the requirements and the reference solution as context, so his hints are precise.
 - **Never writes code.** No code in the editor, no pseudocode, no example blocks. Suggestions come as ideas in plain language: iterating over a list, checking a condition, appending to a result list. If the student asks for code he politely refuses and goes back to explaining.
-- **Can run the tests.** He can read what is in the editor and run the tests for the student, but his instructions forbid him from editing the code.
+- **Can run the tests.** He can read what is in the editor and run the tests for the student, but his instructions forbid him from editing the code. The student can also press **Run tests** under the editor.
 - **Personality.** Friendly, patient, approachable and clear, and a little absent-minded about details.
 
 ## Instructions shown to the student

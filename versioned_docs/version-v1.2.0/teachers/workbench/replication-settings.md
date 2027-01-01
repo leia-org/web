@@ -193,11 +193,12 @@ The **Data Usage** section asks every student for consent before the activity an
 | 3 | **Conversation automated removal** | Deletes the conversation of a student who **declined**, about five minutes after they finish the whole activity. The messages, the supervisor flags and the traces kept by the platform's monitoring service are removed; the session itself stays, with its times and its score. Available only while consent is enabled. |
 | 4 | **Save** | Writes the three settings together. Disabled while consent is on and the message is empty. |
 
-The settings apply to the students who join after you save. Three things to know before you rely on them:
+The settings apply to the students who join after you save. Four things to know before you rely on them:
 
 - The sessions of students who declined are left out of the CSV file, whether automated removal is on or not. They stay listed in **Conversations**, without messages once the removal has run.
 - Sessions started with **Test activity** are never asked for consent.
 - With automated removal off, a student who declines keeps their conversation in **Conversations**. Decide with your institution whether that is acceptable.
+- The platform's monitoring service may also record the text of the chat, for the students who accept and, when consent is not enabled, for everybody. It does not record the text of a student who declines. Mention it in the consent message if your institution requires it.
 
 ## A checklist for a class session
 

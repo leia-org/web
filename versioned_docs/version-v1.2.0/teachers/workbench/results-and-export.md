@@ -160,7 +160,7 @@ The supervisor flags and the configuration snapshot are not in the file. Read th
 ## Suggested grading routine
 
 1. Open the sessions with the lowest scores first. A very low score often means an empty or malformed submission rather than a bad interview.
-2. Read the transcript before the evaluation. The evaluation only sees the submission and the reference solution, not the conversation.
+2. Read the transcript before the evaluation. The **Classic** evaluation only sees the submission, the reference solution and the evaluation prompt, not the conversation. A **Rubric** can also grade the conversation.
 3. Check the supervisor flags for students who asked the character for the answer.
 4. Adjust the score when you disagree with the model, or keep your own grades outside LEIA and use the CSV as evidence.
 5. Download the CSV at the end of the course and keep it with your records, the replication can be deleted later.

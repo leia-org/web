@@ -82,7 +82,7 @@ The **Persona** card of the preview now shows your character.
 3. Rewrite **Description** (3), what the student sees.
 4. Rewrite **Details** (5), what only the character knows.
 5. Rewrite **Solution** (6), the reference answer in the chosen **Solution Format** (8).
-6. Adjust **Evaluation Prompt** (9) if you want the grader to focus on something. The server refuses an empty prompt when you finish, so keep at least one line.
+6. Adjust **Evaluation Prompt** (9) if you want the grader to focus on something. You can leave it empty. The grader then uses its general instructions.
 7. Leave **Process** (10) as it is. The behaviour you are reusing expects that process.
 8. Press **Save** (12).
 

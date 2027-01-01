@@ -25,7 +25,7 @@ authors:
 If you want a new exercise similar to one that already exists, start from a [featured LEIA](../featured-leias/index.md) with **Design from this**. The tutorial [Your own LEIA from a featured one](create-from-featured.md) shows every step.
 :::
 
-A LEIA with the **Editor** widget becomes a programming tutor. The student writes code in an editor next to the chat, the LEIA reads it, comments on it and runs the tests you defined. The example is the FizzBuzz function in Python with Ada Okafor, a patient tutor who asks guiding questions instead of giving the answer.
+A LEIA with the **Editor** widget becomes a programming tutor. The student writes code in an editor next to the chat, the LEIA reads it, comments on it and runs the tests you defined, and the student can run them too. The example is the FizzBuzz function in Python with Ada Okafor, a patient tutor who asks guiding questions instead of giving the answer.
 
 This video builds a similar exercise, a palindrome function in JavaScript: the editor widget, its tests and tools, and a try as a student (under 3 minutes, no sound, the waits for the AI are sped up). It comes from [Widgets](../teachers/designer/widgets.md).
 
@@ -92,7 +92,7 @@ Full reference in [Code editor widget](../teachers/designer/widgets.md).
 
 1. Press **Go to LEIAs** in the success dialog.
 2. Move the mouse over the row of your LEIA and press **Test LEIA**. The editor appears on the right.
-3. Write a wrong implementation and ask Ada to check it. The test strip updates.
+3. Write a wrong implementation and ask Ada to check it. The test strip updates. The **Run tests** button is not here, students get it in the Workbench.
 4. Ask for a hint and make sure Ada does not paste the full solution.
 
 See [Test a LEIA](../teachers/designer/test-leia.md).
@@ -120,7 +120,7 @@ See [LEIA settings in a replication](../teachers/workbench/leia-settings.md).
 
 ![Editor widget as seen by the student](../img/teachers/students/06-widgets.webp)
 
-The editor sits next to the chat. There is no run button. Students ask Ada to check their code, Ada runs the tests and the results appear under the editor. When they are done, **Continue to solution** at the top opens the solution editor with their code in it, and **Send solution** submits it.
+The editor sits next to the chat; the picture shows the featured anagram exercise. Students press **Run tests** (3) to check their code by themselves, or ask Ada to check it, and the results appear under the editor (2) in both cases. Ada does not see the runs the student starts, so students should tell her what failed or ask her to run the tests. When they are done, **Continue to solution** (4) opens the solution editor with their code in it, and **Send solution** submits it.
 
 ## Tips
 
